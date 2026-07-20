@@ -1,0 +1,897 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EoinAir</title>
+    <style>
+        :root {
+            --primary: #2c3e50;
+            --accent: #e74c3c;
+            --bg: #f4f7f6;
+            --card-bg: #ffffff;
+            --success: #27ae60;
+            --warning: #f39c12;
+            --info: #3498db;
+        }
+        * { box-sizing: border-box; }
+        body { font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; background-color: var(--bg); margin: 0; padding: 20px; color: var(--primary); }
+        .container { max-width: 1100px; margin: auto; }
+        h1 { text-align: center; color: var(--primary); margin-bottom: 5px; }
+        .subtitle { text-align: center; color: #888; font-size: 14px; margin-bottom: 20px; }
+        .panel { background: var(--card-bg); padding: 20px; border-radius: 8px; box-shadow: 0 4px 6px rgba(0,0,0,0.1); margin-bottom: 20px; }
+        .form-group { margin-bottom: 15px; }
+        label { display: block; font-weight: bold; margin-bottom: 5px; }
+        .checkbox-group { display: flex; flex-wrap: wrap; gap: 12px; align-items: center; }
+        .btn { background: var(--accent); color: white; border: none; padding: 12px 24px; font-size: 16px; border-radius: 5px; cursor: pointer; width: 100%; font-weight: bold; transition: background 0.2s; }
+        .btn:hover { background: #c0392b; }
+        .btn-secondary { background: var(--info); width: auto; padding: 8px 16px; font-size: 14px; margin-right: 5px; margin-bottom: 5px; border: none; border-radius: 4px; color: white; cursor: pointer; transition: background 0.2s; }
+        .btn-secondary:hover { background: #2980b9; }
+        .btn-small { background: #95a5a6; padding: 4px 10px; font-size: 12px; border: none; border-radius: 3px; color: white; cursor: pointer; }
+        .btn-small:hover { background: #7f8c8d; }
+        .btn-back { background: #6c757d; width: auto; margin-bottom: 15px; }
+        .btn-back:hover { background: #5a6268; }
+        select, input[type="date"], input[type="number"], input[type="time"] { width: 100%; padding: 10px; border: 1px solid #ccc; border-radius: 4px; font-size: 14px; }
+        .day-cb-group label { background: #eee; padding: 5px 10px; border-radius: 4px; font-weight: normal; cursor: pointer; font-size: 14px; transition: all 0.2s; user-select: none; }
+        .day-cb-group label:hover { background: #ddd; }
+        .day-cb-group label.active { background: var(--accent); color: white; }
+        .day-cb-group input { margin-right: 5px; }
+
+        .results-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 20px; }
+        .destination-card { background: var(--card-bg); border-radius: 12px; overflow: hidden; box-shadow: 0 2px 8px rgba(0,0,0,0.1); transition: transform 0.2s, box-shadow 0.2s; cursor: pointer; position: relative; }
+        .destination-card:hover { transform: translateY(-4px); box-shadow: 0 8px 20px rgba(0,0,0,0.15); }
+        .destination-card.hidden { display: none; }
+        .card-image { width: 100%; height: 160px; object-fit: cover; background: linear-gradient(135deg, #667eea 0%, #764ba2 100%); }
+        .card-image.no-img { display: flex; align-items: center; justify-content: center; color: white; font-size: 48px; }
+        .card-body { padding: 15px; }
+        .card-price { font-size: 32px; font-weight: bold; color: var(--accent); line-height: 1; }
+        .card-price span { font-size: 14px; color: #888; font-weight: normal; }
+        .card-destination { font-size: 20px; font-weight: bold; margin: 8px 0 4px; }
+        .card-country { font-size: 14px; color: #888; margin-bottom: 10px; }
+        .card-details { font-size: 13px; color: #666; line-height: 1.8; }
+        .card-details .tag { display: inline-block; background: #f0f0f0; padding: 2px 8px; border-radius: 12px; font-size: 12px; margin-right: 4px; }
+        .card-details .tag.direct { background: #d4edda; color: #155724; }
+        .card-details .tag.stops { background: #fff3cd; color: #856404; }
+        .card-details .tag.airline { background: #e3f2fd; color: #1565c0; }
+        .card-details .tag.airport { background: #fce4ec; color: #c2185b; }
+        .stops-0 { border-top: 4px solid var(--success); }
+        .stops-1 { border-top: 4px solid var(--warning); }
+        .stops-2 { border-top: 4px solid var(--accent); }
+
+        .flight-detail-card { background: var(--card-bg); padding: 20px; border-radius: 8px; box-shadow: 0 2px 8px rgba(0,0,0,0.1); margin-bottom: 15px; border-left: 5px solid var(--info); }
+        .flight-detail-card.best { border-left-color: var(--success); }
+        .flight-detail-card:hover { box-shadow: 0 4px 12px rgba(0,0,0,0.15); }
+        .flight-header { display: flex; justify-content: space-between; align-items: center; margin-bottom: 15px; flex-wrap: wrap; gap: 10px; }
+        .flight-price-big { font-size: 28px; font-weight: bold; color: var(--accent); }
+        .flight-type { font-size: 14px; color: #888; }
+        .leg-section { border-top: 1px solid #eee; padding-top: 15px; margin-top: 15px; }
+        .leg-title { font-weight: bold; font-size: 14px; color: var(--primary); margin-bottom: 10px; text-transform: uppercase; letter-spacing: 1px; }
+        .leg-flight { display: flex; align-items: center; gap: 15px; margin-bottom: 12px; flex-wrap: wrap; }
+        .leg-flight img { height: 24px; }
+        .leg-time { font-size: 16px; font-weight: bold; }
+        .leg-airport { font-size: 13px; color: #666; }
+        .leg-duration { font-size: 13px; color: #888; background: #f5f5f5; padding: 2px 8px; border-radius: 12px; }
+        .layover-box { background: #fff8e1; border-left: 3px solid var(--warning); padding: 8px 12px; margin: 8px 0; border-radius: 4px; font-size: 13px; color: #856404; }
+        .flight-footer { display: flex; justify-content: space-between; align-items: center; margin-top: 15px; padding-top: 15px; border-top: 1px solid #eee; flex-wrap: wrap; gap: 10px; }
+        .carbon-info { font-size: 12px; color: #888; }
+        .book-btn { background: var(--success); color: white; text-decoration: none; padding: 10px 20px; border-radius: 5px; font-weight: bold; font-size: 14px; transition: background 0.2s; display: inline-block; }
+        .book-btn:hover { background: #2ecc71; }
+
+        .loading { text-align: center; font-size: 18px; padding: 40px; display: none; }
+        .spinner { border: 4px solid #f3f3f3; border-top: 4px solid var(--accent); border-radius: 50%; width: 30px; height: 30px; animation: spin 1s linear infinite; margin: 0 auto 15px; }
+        @keyframes spin { 0% { transform: rotate(0deg); } 100% { transform: rotate(360deg); } }
+
+        .row { display: flex; gap: 15px; }
+        .col { flex: 1; }
+        .quick-btns { display: flex; flex-wrap: wrap; gap: 5px; }
+        .error-msg { color: var(--accent); background: #fdeaea; padding: 10px; border-radius: 4px; margin-bottom: 10px; display: none; }
+        .stats-bar { display: flex; justify-content: space-between; align-items: center; padding: 10px 0; border-bottom: 1px solid #eee; margin-bottom: 15px; font-size: 14px; color: #666; flex-wrap: wrap; gap: 10px; }
+        .filter-bar { display: flex; gap: 10px; flex-wrap: wrap; margin-bottom: 15px; align-items: center; }
+        .filter-bar select { width: auto; padding: 6px 10px; font-size: 13px; }
+        .filter-bar input { width: auto; padding: 6px 10px; font-size: 13px; }
+        .no-results { text-align: center; padding: 40px; color: #888; font-size: 16px; }
+        .quota-warning { background: #fff3cd; color: #856404; padding: 8px 12px; border-radius: 4px; font-size: 13px; margin-bottom: 10px; display: none; }
+        .step-indicator { text-align: center; margin-bottom: 20px; }
+        .step-indicator span { display: inline-block; padding: 8px 16px; border-radius: 20px; font-size: 14px; font-weight: bold; }
+        .step-indicator .active { background: var(--accent); color: white; }
+        .step-indicator .inactive { background: #eee; color: #888; }
+        .step-arrow { color: #888; margin: 0 10px; font-size: 18px; }
+
+        @media (max-width: 600px) { 
+            .row { flex-direction: column; } 
+            .results-grid { grid-template-columns: 1fr; }
+            .stats-bar { flex-direction: column; align-items: flex-start; }
+            .flight-header { flex-direction: column; align-items: flex-start; }
+            .leg-flight { flex-direction: column; align-items: flex-start; gap: 5px; }
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <h1>✈️ EoinAir</h1>
+    <p class="subtitle">Find the cheapest flights from Ireland for your school holidays</p>
+
+    <div class="panel" id="searchPanel">
+        <div class="form-group">
+            <label>1. Departure Airports:</label>
+            <div class="checkbox-group" id="airportGroup">
+                <label><input type="checkbox" class="airport-cb" value="DUB" checked> Dublin (DUB)</label>
+                <label><input type="checkbox" class="airport-cb" value="NOC"> Knock (NOC)</label>
+                <label><input type="checkbox" class="airport-cb" value="BFS"> Belfast Int. (BFS)</label>
+                <label><input type="checkbox" class="airport-cb" value="BHD"> Belfast City (BHD)</label>
+                <label><input type="checkbox" class="airport-cb" value="LDY"> Derry (LDY)</label>
+            </div>
+            <div class="quick-btns" style="margin-top:5px;">
+                <button class="btn-secondary" onclick="selectAllAirports(true)">Select All</button>
+                <button class="btn-secondary" onclick="selectAllAirports(false)">Clear All</button>
+            </div>
+        </div>
+
+        <div class="form-group">
+            <label>2. Teacher Holiday Presets (Irish School Calendar 2025/2026):</label>
+            <select id="presetSelect" onchange="applyPreset()">
+                <option value="custom">-- Custom Dates --</option>
+                <option value="summer25">Summer 2025 (June/July/Aug)</option>
+                <option value="halloween25">Halloween 2025 (Oct Mid-term)</option>
+                <option value="christmas25">Christmas 2025 (2 Weeks)</option>
+                <option value="feb26">February 2026 Mid-Term</option>
+                <option value="stpatricks26">St. Patrick's Day 2026</option>
+                <option value="easter26">Easter 2026 (2 Weeks)</option>
+                <option value="mayBH26">May Bank Holiday 2026</option>
+                <option value="summer26">Summer 2026 (June/July/Aug)</option>
+            </select>
+        </div>
+
+        <div class="row">
+            <div class="col">
+                <div class="form-group">
+                    <label>3. Outbound Date:</label>
+                    <input type="date" id="outboundDate">
+                    <div style="display:flex; gap:5px; margin-top:5px;">
+                        <input type="time" id="outTimeFrom" title="Depart After">
+                        <input type="time" id="outTimeTo" title="Depart Before">
+                    </div>
+                    <small style="color:#666;">Leave blank for any time. e.g. 17:00 to 23:59 for after school.</small>
+                </div>
+            </div>
+            <div class="col">
+                <div class="form-group">
+                    <label>4. Return Date:</label>
+                    <input type="date" id="returnDate">
+                    <div style="display:flex; gap:5px; margin-top:5px;">
+                        <input type="time" id="retTimeFrom" title="Return After">
+                        <input type="time" id="retTimeTo" title="Return Before">
+                    </div>
+                    <small style="color:#666;">Leave blank for any time.</small>
+                </div>
+            </div>
+        </div>
+
+        <div class="row">
+            <div class="col">
+                <div class="form-group">
+                    <label>5. Days to Fly OUT:</label>
+                    <div class="quick-btns">
+                        <button class="btn-secondary" onclick="setDays('out', [1,2,3,4,5,6,7])">Any Day</button>
+                        <button class="btn-secondary" onclick="setDays('out', [5,6,7])">Weekends + Fri</button>
+                    </div>
+                    <div class="checkbox-group day-cb-group" id="outDays" style="margin-top:5px;">
+                        <label><input type="checkbox" class="out-day" value="1"> Mon</label>
+                        <label><input type="checkbox" class="out-day" value="2"> Tue</label>
+                        <label><input type="checkbox" class="out-day" value="3"> Wed</label>
+                        <label><input type="checkbox" class="out-day" value="4"> Thu</label>
+                        <label><input type="checkbox" class="out-day" value="5"> Fri</label>
+                        <label><input type="checkbox" class="out-day" value="6"> Sat</label>
+                        <label><input type="checkbox" class="out-day" value="7"> Sun</label>
+                    </div>
+                </div>
+            </div>
+            <div class="col">
+                <div class="form-group">
+                    <label>6. Days to RETURN:</label>
+                    <div class="quick-btns">
+                        <button class="btn-secondary" onclick="setDays('ret', [1,2,3,4,5,6,7])">Any Day</button>
+                        <button class="btn-secondary" onclick="setDays('ret', [6,7])">Weekends Only</button>
+                    </div>
+                    <div class="checkbox-group day-cb-group" id="retDays" style="margin-top:5px;">
+                        <label><input type="checkbox" class="ret-day" value="1"> Mon</label>
+                        <label><input type="checkbox" class="ret-day" value="2"> Tue</label>
+                        <label><input type="checkbox" class="ret-day" value="3"> Wed</label>
+                        <label><input type="checkbox" class="ret-day" value="4"> Thu</label>
+                        <label><input type="checkbox" class="ret-day" value="5"> Fri</label>
+                        <label><input type="checkbox" class="ret-day" value="6"> Sat</label>
+                        <label><input type="checkbox" class="ret-day" value="7"> Sun</label>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="form-group">
+            <label>7. Passengers:</label>
+            <div class="row">
+                <input type="number" id="adults" value="2" min="1" max="9" placeholder="Adults">
+                <input type="number" id="children" value="0" min="0" max="9" placeholder="Children">
+                <input type="number" id="infants" value="0" min="0" max="9" placeholder="Infants">
+            </div>
+        </div>
+
+        <div class="row">
+            <div class="col">
+                <div class="form-group">
+                    <label>8. Max Budget (€) & Sort By:</label>
+                    <input type="number" id="maxPrice" placeholder="e.g. 200 (Blank for any)">
+                    <select id="sortSelect">
+                        <option value="price">Sort: Cheapest First</option>
+                        <option value="duration">Sort: Shortest Flight First</option>
+                        <option value="date">Sort: Earliest Departure First</option>
+                    </select>
+                </div>
+            </div>
+            <div class="col">
+                <div class="form-group">
+                    <label>9. Other Filters:</label>
+                    <div class="checkbox-group">
+                        <label><input type="checkbox" id="directOnly" checked> Direct Only</label>
+                        <label><input type="checkbox" id="excludeUK"> Exclude UK</label>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div id="quotaWarning" class="quota-warning"></div>
+        <div id="errorMsg" class="error-msg"></div>
+        <button class="btn" onclick="searchFlights()">Search Flights</button>
+    </div>
+
+    <div id="loading" class="loading">
+        <div class="spinner"></div>
+        <div id="loadingText">Searching Google Flights...</div>
+    </div>
+    <div id="results"></div>
+</div>
+
+<script>
+    // API KEY - EDIT THIS LINE
+    const API_KEY = '2bb7c9f2a04de0287f65c4383328a80f62e7aae4d67bb258d5f4381bb791424a';
+
+    const presets = {
+        summer25: { outDate: "2025-06-01", retDate: "2025-08-31", outDays: [1,2,3,4,5,6,7], retDays: [1,2,3,4,5,6,7] },
+        halloween25: { outDate: "2025-10-24", retDate: "2025-11-02", outDays: [5,6,7], retDays: [6,7] },
+        christmas25: { outDate: "2025-12-19", retDate: "2026-01-04", outDays: [5,6,7,1], retDays: [6,7] },
+        feb26: { outDate: "2026-02-13", retDate: "2026-02-22", outDays: [5,6,7], retDays: [6,7] },
+        stpatricks26: { outDate: "2026-03-13", retDate: "2026-03-17", outDays: [5,6], retDays: [6,7] },
+        easter26: { outDate: "2026-03-28", retDate: "2026-04-12", outDays: [5,6,7,1,2,3,4], retDays: [6,7] },
+        mayBH26: { outDate: "2026-05-01", retDate: "2026-05-04", outDays: [5], retDays: [1,2] },
+        summer26: { outDate: "2026-06-01", retDate: "2026-08-31", outDays: [1,2,3,4,5,6,7], retDays: [1,2,3,4,5,6,7] }
+    };
+
+    const UK_COUNTRIES = ["GB","UK","IM","GG","JE"];
+    const UK_AIRPORTS = ["LHR","LGW","STN","LTN","MAN","BHX","BRS","EDI","GLA","NCL","LBA","DSA","EMA","CWL","SEN","BOH","EXT","SOU","PIK","PRE","MME","HUY","NWI","ABZ","INV","DND"];
+
+    function getQuotaUsed() { return parseInt(localStorage.getItem('eoinair_quota_used') || '0'); }
+    function incrementQuota(count = 1) {
+        const used = getQuotaUsed() + count;
+        localStorage.setItem('eoinair_quota_used', used.toString());
+        localStorage.setItem('eoinair_quota_month', new Date().getMonth().toString());
+        return used;
+    }
+    function resetQuotaIfNewMonth() {
+        const savedMonth = localStorage.getItem('eoinair_quota_month');
+        const currentMonth = new Date().getMonth().toString();
+        if (savedMonth !== currentMonth) {
+            localStorage.setItem('eoinair_quota_used', '0');
+            localStorage.setItem('eoinair_quota_month', currentMonth);
+        }
+    }
+
+    function setDays(type, daysArray) {
+        const cbs = document.querySelectorAll(`.${type}-day`);
+        cbs.forEach(cb => { cb.checked = daysArray.includes(parseInt(cb.value)); });
+        updateDayLabels();
+    }
+
+    function updateDayLabels() {
+        document.querySelectorAll('.day-cb-group label').forEach(label => {
+            const cb = label.querySelector('input');
+            if (cb.checked) label.classList.add('active');
+            else label.classList.remove('active');
+        });
+    }
+
+    function applyPreset() {
+        const dropdown = document.getElementById('presetSelect');
+        const val = dropdown.value;
+        if (val === 'custom' || !presets[val]) return;
+        const p = presets[val];
+        document.getElementById('outboundDate').value = p.outDate;
+        document.getElementById('returnDate').value = p.retDate;
+        setDays('out', p.outDays);
+        setDays('ret', p.retDays);
+    }
+
+    function selectAllAirports(state) {
+        document.querySelectorAll('.airport-cb').forEach(cb => cb.checked = state);
+    }
+
+    function showError(msg) {
+        const el = document.getElementById('errorMsg');
+        el.textContent = msg;
+        el.style.display = 'block';
+        setTimeout(() => el.style.display = 'none', 6000);
+    }
+
+    function showQuotaWarning() {
+        const used = getQuotaUsed();
+        const remaining = 250 - used;
+        const el = document.getElementById('quotaWarning');
+        if (remaining <= 50) {
+            el.style.display = 'block';
+            el.style.background = remaining <= 10 ? '#f8d7da' : '#fff3cd';
+            el.style.color = remaining <= 10 ? '#721c24' : '#856404';
+            el.innerHTML = `⚠️ <strong>${used}</strong> of 250 searches used. <strong>${remaining}</strong> remaining this month.`;
+        } else if (used > 0) {
+            el.style.display = 'block';
+            el.style.background = '#fff3cd';
+            el.style.color = '#856404';
+            el.innerHTML = `ℹ️ <strong>${used}</strong> of 250 searches used. <strong>${remaining}</strong> remaining.`;
+        }
+    }
+
+    function saveSettings() {
+        const selectedAirports = Array.from(document.querySelectorAll('.airport-cb:checked')).map(cb => cb.value);
+        localStorage.setItem('teacherAirports', JSON.stringify(selectedAirports));
+        localStorage.setItem('directOnly', document.getElementById('directOnly').checked);
+        localStorage.setItem('excludeUK', document.getElementById('excludeUK').checked);
+        localStorage.setItem('adults', document.getElementById('adults').value);
+        localStorage.setItem('children', document.getElementById('children').value);
+        localStorage.setItem('infants', document.getElementById('infants').value);
+    }
+
+    function loadSettings() {
+        const savedAirports = JSON.parse(localStorage.getItem('teacherAirports'));
+        if (savedAirports && savedAirports.length > 0) {
+            document.querySelectorAll('.airport-cb').forEach(cb => { cb.checked = savedAirports.includes(cb.value); });
+        }
+        if (localStorage.getItem('directOnly') !== null) {
+            document.getElementById('directOnly').checked = JSON.parse(localStorage.getItem('directOnly'));
+        }
+        if (localStorage.getItem('excludeUK') !== null) {
+            document.getElementById('excludeUK').checked = JSON.parse(localStorage.getItem('excludeUK'));
+        }
+        ['adults','children','infants'].forEach(id => {
+            if (localStorage.getItem(id)) document.getElementById(id).value = localStorage.getItem(id);
+        });
+        resetQuotaIfNewMonth();
+        showQuotaWarning();
+        updateDayLabels();
+    }
+
+    function formatDuration(minutes) {
+        const h = Math.floor(minutes / 60);
+        const m = minutes % 60;
+        return `${h}h ${m > 0 ? m + 'm' : ''}`;
+    }
+
+    function formatDateTime(dateStr) {
+        if (!dateStr) return 'N/A';
+        const d = new Date(dateStr);
+        return d.toLocaleString('en-IE', { weekday: 'short', day: 'numeric', month: 'short', hour: '2-digit', minute: '2-digit', hour12: false });
+    }
+
+    function dayOfWeekMatches(dateStr, allowedDays) {
+        if (!allowedDays || allowedDays.length === 0) return true;
+        const day = new Date(dateStr).getDay();
+        const convertedDay = day === 0 ? 7 : day;
+        return allowedDays.includes(convertedDay);
+    }
+
+    function timeInRange(timeStr, fromStr, toStr) {
+        if (!fromStr && !toStr) return true;
+        const time = new Date(timeStr);
+        const totalMins = time.getHours() * 60 + time.getMinutes();
+        if (fromStr) {
+            const [fh, fm] = fromStr.split(':').map(Number);
+            if (totalMins < (fh * 60 + fm)) return false;
+        }
+        if (toStr) {
+            const [th, tm] = toStr.split(':').map(Number);
+            if (totalMins > (th * 60 + tm)) return false;
+        }
+        return true;
+    }
+
+    function isUKDestination(countryCode, airportCode) {
+        if (countryCode && UK_COUNTRIES.includes(countryCode.toUpperCase())) return true;
+        if (airportCode && UK_AIRPORTS.includes(airportCode.toUpperCase())) return true;
+        return false;
+    }
+
+    function timeToHourRange(timeStr) {
+        if (!timeStr) return null;
+        const [h] = timeStr.split(':').map(Number);
+        return h;
+    }
+
+    let currentSearchParams = {};
+    let currentDestinations = [];
+
+    async function searchFlights() {
+        if (API_KEY === 'YOUR_SERPAPI_KEY_HERE') {
+            showError("Please edit the API_KEY constant in the code and add your SerpApi key.");
+            return;
+        }
+
+        const selectedAirports = Array.from(document.querySelectorAll('.airport-cb:checked')).map(cb => cb.value);
+        if (selectedAirports.length === 0) { showError("Please select at least one airport."); return; }
+
+        const outDate = document.getElementById('outboundDate').value;
+        const retDate = document.getElementById('returnDate').value;
+        if (!outDate || !retDate) { showError("Please select outbound and return dates or a preset."); return; }
+        if (new Date(outDate) > new Date(retDate)) { showError("Return date must be after outbound date."); return; }
+
+        const outTimeFrom = document.getElementById('outTimeFrom').value;
+        const outTimeTo = document.getElementById('outTimeTo').value;
+        const retTimeFrom = document.getElementById('retTimeFrom').value;
+        const retTimeTo = document.getElementById('retTimeTo').value;
+
+        const adults = parseInt(document.getElementById('adults').value) || 2;
+        const children = parseInt(document.getElementById('children').value) || 0;
+        const infants = parseInt(document.getElementById('infants').value) || 0;
+        const maxPrice = document.getElementById('maxPrice').value;
+        const sortBy = document.getElementById('sortSelect').value;
+        const directOnly = document.getElementById('directOnly').checked;
+        const excludeUK = document.getElementById('excludeUK').checked;
+
+        const outDays = Array.from(document.querySelectorAll('.out-day:checked')).map(cb => parseInt(cb.value));
+        const retDays = Array.from(document.querySelectorAll('.ret-day:checked')).map(cb => parseInt(cb.value));
+
+        if (outDays.length === 0 || retDays.length === 0) { 
+            showError("Please select at least one day of the week to fly out and return."); 
+            return; 
+        }
+
+        if (getQuotaUsed() >= 250) {
+            showError("You have used all 250 free searches this month. Wait until next month or upgrade your plan.");
+            return;
+        }
+
+        saveSettings();
+
+        currentSearchParams = {
+            apiKey: API_KEY, outDate, retDate, outTimeFrom, outTimeTo, retTimeFrom, retTimeTo,
+            adults, children, infants, maxPrice, sortBy, directOnly, excludeUK, outDays, retDays
+        };
+
+        document.getElementById('loading').style.display = 'block';
+        document.getElementById('loadingText').textContent = 'Step 1/2: Finding cheap destinations...';
+        document.getElementById('results').innerHTML = '';
+        document.getElementById('errorMsg').style.display = 'none';
+
+        const flyFrom = selectedAirports.join(',');
+        const exploreUrl = `https://serpapi.com/search?engine=google_flights&departure_id=${flyFrom}&outbound_date=${outDate}&return_date=${retDate}&currency=EUR&hl=en&gl=ie&api_key=${API_KEY}&type=1&travel_class=1&adults=${adults}&children=${children}&infants_in_seat=${infants}`;
+
+        try {
+            const response = await fetch(exploreUrl);
+
+            if (!response.ok) {
+                const errorData = await response.json().catch(() => ({}));
+                if (response.status === 401) {
+                    showError("Invalid API key. Please check your SerpApi key.");
+                } else if (response.status === 429) {
+                    showError("Rate limit exceeded. You've used your 250 free searches this month.");
+                } else {
+                    showError(errorData.error || `API error: ${response.status}. Try again later.`);
+                }
+                document.getElementById('loading').style.display = 'none';
+                return;
+            }
+
+            const data = await response.json();
+            incrementQuota(1);
+            showQuotaWarning();
+            document.getElementById('loading').style.display = 'none';
+            displayDestinations(data, currentSearchParams);
+        } catch (error) {
+            document.getElementById('loading').style.display = 'none';
+            showError("Network error. Check your internet connection and try again.");
+        }
+    }
+
+    function displayDestinations(data, filters) {
+        const container = document.getElementById('results');
+        container.innerHTML = '';
+
+        const stepIndicator = document.createElement('div');
+        stepIndicator.className = 'step-indicator';
+        stepIndicator.innerHTML = '<span class="active">1. Choose Destination</span><span class="step-arrow">→</span><span class="inactive">2. View Flight Details</span>';
+        container.appendChild(stepIndicator);
+
+        let allDestinations = [];
+
+        if (data.destinations) {
+            allDestinations = data.destinations;
+        } else if (data.best_flights) {
+            const seen = new Set();
+            data.best_flights.forEach(f => {
+                const dest = f.flights && f.flights[f.flights.length - 1] ? f.flights[f.flights.length - 1].arrival_airport : null;
+                if (dest && !seen.has(dest.id)) {
+                    seen.add(dest.id);
+                    allDestinations.push({
+                        name: dest.name,
+                        airport_code: dest.id,
+                        city: dest.name.replace(/\s+(International|Airport|Regional).*$/i, ''),
+                        price: f.price,
+                        duration: f.total_duration,
+                        stops: f.flights.length - 1,
+                        airline: f.flights[0].airline,
+                        airline_logo: f.flights[0].airline_logo,
+                        thumbnail: data.airports ? data.airports.find(a => a.arrival && a.arrival[0].airport.id === dest.id)?.arrival[0].thumbnail : '',
+                        country_code: data.airports ? data.airports.find(a => a.arrival && a.arrival[0].airport.id === dest.id)?.arrival[0].country_code : '',
+                        departure_airport: f.flights[0].departure_airport.id
+                    });
+                }
+            });
+        }
+
+        if (allDestinations.length === 0) {
+            container.innerHTML += '<div class="no-results">No destinations found. Try widening your date range or removing filters.</div>';
+            return;
+        }
+
+        let filtered = allDestinations.filter(dest => {
+            if (filters.excludeUK && isUKDestination(dest.country_code, dest.airport_code)) return false;
+            if (filters.maxPrice && dest.price > parseFloat(filters.maxPrice)) return false;
+            if (filters.directOnly && dest.stops > 0) return false;
+            return true;
+        });
+
+        if (filtered.length === 0) {
+            container.innerHTML += '<div class="no-results">No flights match your filters. Try removing some restrictions.</div>';
+            return;
+        }
+
+        if (filters.sortBy === 'price') {
+            filtered.sort((a, b) => (a.price || 999999) - (b.price || 999999));
+        } else if (filters.sortBy === 'duration') {
+            filtered.sort((a, b) => (a.duration || 999999) - (b.duration || 999999));
+        }
+
+        const statsDiv = document.createElement('div');
+        statsDiv.className = 'stats-bar';
+        const cheapest = Math.min(...filtered.map(d => d.price || 999999));
+        statsDiv.innerHTML = `<span><strong>${filtered.length}</strong> destination${filtered.length !== 1 ? 's' : ''} found</span><span>Cheapest: <strong>€${cheapest}</strong></span>`;
+        container.appendChild(statsDiv);
+
+        currentDestinations = filtered;
+
+        const grid = document.createElement('div');
+        grid.className = 'results-grid';
+        grid.id = 'resultsGrid';
+
+        filtered.forEach((dest, index) => {
+            const card = document.createElement('div');
+            card.className = `destination-card stops-${Math.min(dest.stops || 0, 2)}`;
+            card.dataset.index = index;
+            card.dataset.airport = dest.airport_code;
+            card.dataset.price = dest.price || 0;
+            card.dataset.duration = dest.duration || 0;
+            card.dataset.stops = dest.stops || 0;
+            card.dataset.name = (dest.name || '').toLowerCase();
+            card.dataset.country = (dest.country_code || '').toLowerCase();
+            card.dataset.direct = (dest.stops === 0) ? 'true' : 'false';
+
+            const stopsBadge = dest.stops === 0 
+                ? '<span class="tag direct">Direct</span>' 
+                : `<span class="tag stops">${dest.stops} stop${dest.stops !== 1 ? 's' : ''}</span>`;
+
+            const imgHtml = dest.thumbnail 
+                ? `<img src="${dest.thumbnail}" class="card-image" alt="${dest.name}" loading="lazy" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';"><div class="card-image no-img" style="display:none;">🌍</div>`
+                : '<div class="card-image no-img">🌍</div>';
+
+            const airlineLogo = dest.airline_logo 
+                ? `<img src="${dest.airline_logo}" alt="${dest.airline}" style="height:20px; vertical-align:middle; margin-right:5px;">` 
+                : '';
+
+            card.innerHTML = `
+                ${imgHtml}
+                <div class="card-body">
+                    <div class="card-price">€${dest.price || '?'}</div>
+                    <div class="card-destination">${dest.city || dest.name || 'Unknown'}</div>
+                    <div class="card-country">${dest.country_code || ''} ${dest.airport_code ? '(' + dest.airport_code + ')' : ''}</div>
+                    <div class="card-details">
+                        ${stopsBadge}
+                        <span class="tag time">${dest.duration ? formatDuration(dest.duration) : ''}</span>
+                        <span class="tag airline">${airlineLogo}${dest.airline || 'Multiple'}</span>
+                        ${dest.departure_airport ? `<span class="tag airport">From ${dest.departure_airport}</span>` : ''}
+                    </div>
+                </div>
+                <div style="padding: 0 15px 15px;">
+                    <button class="btn" style="font-size:14px; padding:10px;" onclick="event.stopPropagation(); viewFlightDetails(${index})">View Exact Times & Book</button>
+                </div>
+            `;
+
+            card.addEventListener('click', () => viewFlightDetails(index));
+            grid.appendChild(card);
+        });
+
+        container.appendChild(grid);
+    }
+
+    async function viewFlightDetails(destinationIndex) {
+        const dest = currentDestinations[destinationIndex];
+        if (!dest) return;
+
+        const filters = currentSearchParams;
+
+        if (getQuotaUsed() >= 250) {
+            showError("You have used all 250 free searches this month.");
+            return;
+        }
+
+        document.getElementById('loading').style.display = 'block';
+        document.getElementById('loadingText').textContent = `Step 2/2: Getting exact flights to ${dest.city || dest.name}...`;
+        document.getElementById('results').innerHTML = '';
+
+        let timeParams = '';
+        if (filters.outTimeFrom || filters.outTimeTo) {
+            const fromHour = timeToHourRange(filters.outTimeFrom) || 0;
+            const toHour = timeToHourRange(filters.outTimeTo) || 23;
+            timeParams += `&outbound_times=${fromHour},${toHour}`;
+        }
+        if (filters.retTimeFrom || filters.retTimeTo) {
+            const fromHour = timeToHourRange(filters.retTimeFrom) || 0;
+            const toHour = timeToHourRange(filters.retTimeTo) || 23;
+            timeParams += `&return_times=${fromHour},${toHour}`;
+        }
+
+        const departureId = dest.departure_airport || 'DUB';
+
+        const detailUrl = `https://serpapi.com/search?engine=google_flights&departure_id=${departureId}&arrival_id=${dest.airport_code}&outbound_date=${filters.outDate}&return_date=${filters.retDate}&currency=EUR&hl=en&gl=ie&api_key=${API_KEY}&type=1&travel_class=1&adults=${filters.adults}&children=${filters.children}&infants_in_seat=${filters.infants}${timeParams}&stops=${filters.directOnly ? '1' : '0'}`;
+
+        try {
+            const response = await fetch(detailUrl);
+
+            if (!response.ok) {
+                const errorData = await response.json().catch(() => ({}));
+                showError(errorData.error || `API error: ${response.status}`);
+                document.getElementById('loading').style.display = 'none';
+                return;
+            }
+
+            const data = await response.json();
+            incrementQuota(1);
+            showQuotaWarning();
+            document.getElementById('loading').style.display = 'none';
+            displayFlightDetails(data, dest, filters);
+        } catch (error) {
+            document.getElementById('loading').style.display = 'none';
+            showError("Network error fetching flight details.");
+        }
+    }
+
+    function displayFlightDetails(data, destination, filters) {
+        const container = document.getElementById('results');
+        container.innerHTML = '';
+
+        const stepIndicator = document.createElement('div');
+        stepIndicator.className = 'step-indicator';
+        stepIndicator.innerHTML = '<span class="inactive">1. Choose Destination</span><span class="step-arrow">→</span><span class="active">2. View Flight Details</span>';
+        container.appendChild(stepIndicator);
+
+        const backBtn = document.createElement('button');
+        backBtn.className = 'btn btn-back';
+        backBtn.textContent = '← Back to Destinations';
+        backBtn.onclick = () => displayDestinations({ destinations: currentDestinations }, filters);
+        container.appendChild(backBtn);
+
+        const header = document.createElement('div');
+        header.style.marginBottom = '20px';
+        header.innerHTML = `<h2 style="margin:0;">${destination.city || destination.name}</h2><p style="color:#888; margin:5px 0 0;">Flights from Ireland • ${formatDateTime(filters.outDate)} → ${formatDateTime(filters.retDate)}</p>`;
+        container.appendChild(header);
+
+        let allFlights = [];
+        if (data.best_flights) allFlights = allFlights.concat(data.best_flights);
+        if (data.other_flights) allFlights = allFlights.concat(data.other_flights);
+
+        if (allFlights.length === 0) {
+            container.innerHTML += '<div class="no-results">No exact flights found for this route. Try different dates or filters.</div>';
+            return;
+        }
+
+        let filtered = allFlights.filter(f => {
+            if (!f.flights || f.flights.length === 0) return false;
+
+            const outFlight = f.flights[0];
+
+            if (outFlight.departure_airport && outFlight.departure_airport.time) {
+                if (!dayOfWeekMatches(outFlight.departure_airport.time, filters.outDays)) return false;
+            }
+
+            const returnLegStart = f.flights.findIndex(flight => {
+                return flight.departure_airport && flight.departure_airport.id === destination.airport_code;
+            });
+            if (returnLegStart >= 0 && f.flights[returnLegStart].departure_airport && f.flights[returnLegStart].departure_airport.time) {
+                if (!dayOfWeekMatches(f.flights[returnLegStart].departure_airport.time, filters.retDays)) return false;
+            }
+
+            if (outFlight.departure_airport && outFlight.departure_airport.time) {
+                if (!timeInRange(outFlight.departure_airport.time, filters.outTimeFrom, filters.outTimeTo)) return false;
+            }
+
+            if (filters.maxPrice && f.price > parseFloat(filters.maxPrice)) return false;
+
+            return true;
+        });
+
+        if (filtered.length === 0) {
+            container.innerHTML += '<div class="no-results">No flights match your time/day filters. Try relaxing them.</div>';
+            return;
+        }
+
+        if (filters.sortBy === 'price') {
+            filtered.sort((a, b) => (a.price || 999999) - (b.price || 999999));
+        } else if (filters.sortBy === 'duration') {
+            filtered.sort((a, b) => (a.total_duration || 999999) - (b.total_duration || 999999));
+        } else if (filters.sortBy === 'date') {
+            filtered.sort((a, b) => {
+                const aTime = a.flights[0] && a.flights[0].departure_airport ? new Date(a.flights[0].departure_airport.time) : new Date(0);
+                const bTime = b.flights[0] && b.flights[0].departure_airport ? new Date(b.flights[0].departure_airport.time) : new Date(0);
+                return aTime - bTime;
+            });
+        }
+
+        const statsDiv = document.createElement('div');
+        statsDiv.className = 'stats-bar';
+        const cheapest = Math.min(...filtered.map(f => f.price || 999999));
+        statsDiv.innerHTML = `<span><strong>${filtered.length}</strong> exact flight${filtered.length !== 1 ? 's' : ''} found</span><span>Cheapest: <strong>€${cheapest}</strong></span>`;
+        container.appendChild(statsDiv);
+
+        filtered.forEach((flight, idx) => {
+            const isBest = idx === 0;
+            const card = document.createElement('div');
+            card.className = `flight-detail-card ${isBest ? 'best' : ''}`;
+
+            const outboundFlights = [];
+            const returnFlights = [];
+            let reachedReturn = false;
+
+            flight.flights.forEach(f => {
+                if (!reachedReturn && f.arrival_airport && f.arrival_airport.id === destination.airport_code) {
+                    outboundFlights.push(f);
+                    reachedReturn = true;
+                } else if (!reachedReturn) {
+                    outboundFlights.push(f);
+                } else {
+                    returnFlights.push(f);
+                }
+            });
+
+            if (returnFlights.length === 0 && outboundFlights.length === flight.flights.length) {
+                const mid = Math.floor(flight.flights.length / 2);
+                outboundFlights.length = 0;
+                returnFlights.length = 0;
+                flight.flights.forEach((f, i) => {
+                    if (i < mid) outboundFlights.push(f);
+                    else returnFlights.push(f);
+                });
+            }
+
+            const stopsCount = flight.flights.length - 2;
+            const isDirect = stopsCount === 0;
+
+            let outboundHtml = '';
+            outboundFlights.forEach((f, i) => {
+                const isLayover = i > 0;
+                if (isLayover && flight.layovers && flight.layovers[i-1]) {
+                    const layover = flight.layovers[i-1];
+                    outboundHtml += `<div class="layover-box">⏱️ Layover at ${layover.name}: ${formatDuration(layover.duration)}</div>`;
+                }
+                outboundHtml += `
+                    <div class="leg-flight">
+                        <img src="${f.airline_logo || ''}" alt="${f.airline}" onerror="this.style.display='none'">
+                        <div>
+                            <div class="leg-time">${formatDateTime(f.departure_airport.time)} → ${formatDateTime(f.arrival_airport.time)}</div>
+                            <div class="leg-airport">${f.departure_airport.name} (${f.departure_airport.id}) → ${f.arrival_airport.name} (${f.arrival_airport.id})</div>
+                            <div style="margin-top:4px;"><span class="leg-duration">${formatDuration(f.duration)}</span> <span class="tag airline">${f.airline} ${f.flight_number}</span> <span class="tag">${f.travel_class}</span></div>
+                        </div>
+                    </div>
+                `;
+            });
+
+            let returnHtml = '';
+            returnFlights.forEach((f, i) => {
+                const isLayover = i > 0;
+                if (isLayover && flight.layovers) {
+                    const layoverIndex = outboundFlights.length + i - 1;
+                    if (flight.layovers[layoverIndex]) {
+                        const layover = flight.layovers[layoverIndex];
+                        returnHtml += `<div class="layover-box">⏱️ Layover at ${layover.name}: ${formatDuration(layover.duration)}</div>`;
+                    }
+                }
+                returnHtml += `
+                    <div class="leg-flight">
+                        <img src="${f.airline_logo || ''}" alt="${f.airline}" onerror="this.style.display='none'">
+                        <div>
+                            <div class="leg-time">${formatDateTime(f.departure_airport.time)} → ${formatDateTime(f.arrival_airport.time)}</div>
+                            <div class="leg-airport">${f.departure_airport.name} (${f.departure_airport.id}) → ${f.arrival_airport.name} (${f.arrival_airport.id})</div>
+                            <div style="margin-top:4px;"><span class="leg-duration">${formatDuration(f.duration)}</span> <span class="tag airline">${f.airline} ${f.flight_number}</span> <span class="tag">${f.travel_class}</span></div>
+                        </div>
+                    </div>
+                `;
+            });
+
+            let carbonHtml = '';
+            if (flight.carbon_emissions) {
+                const diff = flight.carbon_emissions.difference_percent;
+                const diffText = diff > 0 ? `+${diff}%` : `${diff}%`;
+                carbonHtml = `<span class="carbon-info">🌱 Carbon: ${diffText} vs typical</span>`;
+            }
+
+            let bookUrl = '';
+            if (data.search_metadata && data.search_metadata.google_flights_url) {
+                bookUrl = data.search_metadata.google_flights_url;
+            }
+            if (flight.departure_token) {
+                bookUrl = `https://www.google.com/travel/flights?hl=en&curr=EUR&tfs=${encodeURIComponent(flight.departure_token)}`;
+            }
+
+            card.innerHTML = `
+                <div class="flight-header">
+                    <div>
+                        <div class="flight-price-big">€${flight.price}</div>
+                        <div class="flight-type">${isDirect ? '✅ Direct Flight' : `${stopsCount} stop${stopsCount !== 1 ? 's' : ''}`} • ${formatDuration(flight.total_duration)} total</div>
+                    </div>
+                    ${isBest ? '<span class="tag direct" style="font-size:14px; padding:4px 12px;">BEST PRICE</span>' : ''}
+                </div>
+
+                <div class="leg-section">
+                    <div class="leg-title">✈️ Outbound</div>
+                    ${outboundHtml}
+                </div>
+
+                <div class="leg-section">
+                    <div class="leg-title">🔄 Return</div>
+                    ${returnHtml}
+                </div>
+
+                <div class="flight-footer">
+                    ${carbonHtml}
+                    ${bookUrl ? `<a href="${bookUrl}" target="_blank" rel="noopener" class="book-btn">Book on Google Flights</a>` : ''}
+                </div>
+            `;
+
+            container.appendChild(card);
+        });
+    }
+
+    window.onload = function() {
+        loadSettings();
+
+        const today = new Date();
+        const presetKeys = Object.keys(presets);
+        let nextHolidaySelected = false;
+
+        for(let key of presetKeys) {
+            const p = presets[key];
+            const presetOutDate = new Date(p.outDate);
+            if(presetOutDate >= today) {
+                document.getElementById('presetSelect').value = key;
+                applyPreset();
+                nextHolidaySelected = true;
+                break;
+            }
+        }
+
+        if(!nextHolidaySelected) {
+            document.getElementById('presetSelect').value = 'custom';
+        }
+
+        document.querySelectorAll('.day-cb-group input').forEach(cb => {
+            cb.addEventListener('change', updateDayLabels);
+        });
+        updateDayLabels();
+    };
+</script>
+</body>
+</html>
