@@ -1,0 +1,1807 @@
+{
+  "source": {
+    "DUB": [
+      "https://www.dublinairport.com/sitemap-destination.xml"
+    ],
+    "SNN": [
+      "https://www.shannonairport.ie/sitemap.xml"
+    ],
+    "NOC": [
+      "https://www.irelandwestairport.com/destination-sitemap.xml"
+    ],
+    "LDY": [
+      "https://www.cityofderryairport.com/destinations-sitemap.xml"
+    ],
+    "BFS": [
+      "https://www.belfastairport.com/sitemaps-1-section-destinations-1-sitemap.xml"
+    ],
+    "BHD": [
+      "https://www.belfastcityairport.com/flight-info/airlines-and-routes"
+    ]
+  },
+  "generated_at": "2026-11-09T21:12:53.134256+00:00",
+  "origins": {
+    "BHD": {
+      "routes": [
+        {
+          "code": "BHX",
+          "city": "Birmingham",
+          "country": "GB",
+          "name": "Birmingham International Airport"
+        },
+        {
+          "code": "CWL",
+          "city": "Cardiff",
+          "country": "GB",
+          "name": "Cardiff International Airport"
+        },
+        {
+          "code": "EMA",
+          "city": "Nottingham",
+          "country": "GB",
+          "name": "East Midlands Airport"
+        },
+        {
+          "code": "EDI",
+          "city": "Edinburgh",
+          "country": "GB",
+          "name": "Edinburgh Airport"
+        },
+        {
+          "code": "EXT",
+          "city": "Exeter",
+          "country": "GB",
+          "name": "Exeter International Airport"
+        },
+        {
+          "code": "GLA",
+          "city": "Glasgow",
+          "country": "GB",
+          "name": "Glasgow International Airport"
+        },
+        {
+          "code": "IOM",
+          "city": "Castletown",
+          "country": "IM",
+          "name": "Isle of Man Airport"
+        },
+        {
+          "code": "LBA",
+          "city": "Leeds",
+          "country": "GB",
+          "name": "Leeds Bradford Airport"
+        },
+        {
+          "code": "MAN",
+          "city": "Manchester",
+          "country": "GB",
+          "name": "Manchester Airport"
+        },
+        {
+          "code": "NQY",
+          "city": "Newquay",
+          "country": "GB",
+          "name": "Newquay Cornwall Airport"
+        },
+        {
+          "code": "SOU",
+          "city": "Southampton",
+          "country": "GB",
+          "name": "Southampton Airport"
+        },
+        {
+          "code": "LHR",
+          "city": "London",
+          "country": "GB",
+          "name": "London Heathrow Airport"
+        },
+        {
+          "code": "LCY",
+          "city": "London",
+          "country": "GB",
+          "name": "London City Airport"
+        },
+        {
+          "code": "BRS",
+          "city": "Bristol",
+          "country": "GB",
+          "name": "Bristol International Airport"
+        },
+        {
+          "code": "LPL",
+          "city": "Liverpool",
+          "country": "GB",
+          "name": "Liverpool John Lennon Airport"
+        },
+        {
+          "code": "LGW",
+          "city": "London",
+          "country": "GB",
+          "name": "London Gatwick Airport"
+        },
+        {
+          "code": "LTN",
+          "city": "London",
+          "country": "GB",
+          "name": "London Luton Airport"
+        },
+        {
+          "code": "SEN",
+          "city": "Southend",
+          "country": "GB",
+          "name": "Southend Airport"
+        },
+        {
+          "code": "AMS",
+          "city": "Amsterdam",
+          "country": "NL",
+          "name": "Amsterdam Airport Schiphol"
+        },
+        {
+          "code": "ABZ",
+          "city": "Aberdeen",
+          "country": "GB",
+          "name": "Aberdeen Dyce Airport"
+        },
+        {
+          "code": "INV",
+          "city": "Inverness",
+          "country": "GB",
+          "name": "Inverness Airport"
+        },
+        {
+          "code": "BLQ",
+          "city": "Bologna",
+          "country": "IT",
+          "name": "Bologna / Borgo Panigale Airport"
+        },
+        {
+          "code": "VRN",
+          "city": "Verona",
+          "country": "IT",
+          "name": "Verona / Villafranca Airport"
+        },
+        {
+          "code": "PMI",
+          "city": "Palma De Mallorca",
+          "country": "ES",
+          "name": "Palma De Mallorca Airport"
+        }
+      ]
+    },
+    "BFS": {
+      "routes": [
+        {
+          "code": "AMS",
+          "city": "Amsterdam",
+          "country": "NL",
+          "name": "Amsterdam Airport Schiphol"
+        },
+        {
+          "code": "CDG",
+          "city": "Paris",
+          "country": "FR",
+          "name": "Charles de Gaulle International Airport"
+        },
+        {
+          "code": "LHR",
+          "city": "London",
+          "country": "GB",
+          "name": "London Heathrow Airport"
+        },
+        {
+          "code": "EDI",
+          "city": "Edinburgh",
+          "country": "GB",
+          "name": "Edinburgh Airport"
+        },
+        {
+          "code": "ACE",
+          "city": "Lanzarote Island",
+          "country": "ES",
+          "name": "Lanzarote Airport"
+        },
+        {
+          "code": "OPO",
+          "city": "Porto",
+          "country": "PT",
+          "name": "Francisco de S\u00e1 Carneiro Airport"
+        },
+        {
+          "code": "MLA",
+          "city": "Luqa",
+          "country": "MT",
+          "name": "Luqa Airport"
+        },
+        {
+          "code": "AGP",
+          "city": "Malaga",
+          "country": "ES",
+          "name": "Malaga Airport"
+        },
+        {
+          "code": "MAN",
+          "city": "Manchester",
+          "country": "GB",
+          "name": "Manchester Airport"
+        }
+      ]
+    },
+    "DUB": {
+      "routes": [
+        {
+          "code": "ABZ",
+          "city": "Aberdeen",
+          "country": "GB",
+          "name": "Aberdeen Dyce Airport"
+        },
+        {
+          "code": "AUH",
+          "city": "Abu Dhabi",
+          "country": "AE",
+          "name": "Abu Dhabi International Airport"
+        },
+        {
+          "code": "AGA",
+          "city": "Agadir",
+          "country": "MA",
+          "name": "Al Massira Airport"
+        },
+        {
+          "code": "AHO",
+          "city": "Alghero",
+          "country": "IT",
+          "name": "Alghero / Fertilia Airport"
+        },
+        {
+          "code": "ALC",
+          "city": "Alicante",
+          "country": "ES",
+          "name": "Alicante International Airport"
+        },
+        {
+          "code": "AMS",
+          "city": "Amsterdam",
+          "country": "NL",
+          "name": "Amsterdam Airport Schiphol"
+        },
+        {
+          "code": "AYT",
+          "city": "Antalya",
+          "country": "TR",
+          "name": "Antalya International Airport"
+        },
+        {
+          "code": "OVD",
+          "city": "Ranon",
+          "country": "ES",
+          "name": "Asturias Airport"
+        },
+        {
+          "code": "ATH",
+          "city": "Athens",
+          "country": "GR",
+          "name": "Eleftherios Venizelos International Airport"
+        },
+        {
+          "code": "ATL",
+          "city": "Atlanta",
+          "country": "US",
+          "name": "Hartsfield/Jackson Atlanta International Airport"
+        },
+        {
+          "code": "BCM",
+          "city": "Bacau",
+          "country": "RO",
+          "name": "Bacau Airport"
+        },
+        {
+          "code": "BCN",
+          "city": "Barcelona",
+          "country": "ES",
+          "name": "Barcelona International Airport"
+        },
+        {
+          "code": "BRI",
+          "city": "Bari",
+          "country": "IT",
+          "name": "Bari / Palese International Airport"
+        },
+        {
+          "code": "BSL",
+          "city": "Bale/Mulhouse",
+          "country": "FR",
+          "name": "EuroAirport Basel-Mulhouse-Freiburg Airport"
+        },
+        {
+          "code": "PEK",
+          "city": "Beijing",
+          "country": "CN",
+          "name": "Beijing Capital International Airport"
+        },
+        {
+          "code": "BGO",
+          "city": "Bergen",
+          "country": "NO",
+          "name": "Bergen Airport Flesland"
+        },
+        {
+          "code": "BER",
+          "city": "Berlin",
+          "country": "DE",
+          "name": "Berlin Brandenburg Airport"
+        },
+        {
+          "code": "BIQ",
+          "city": "Biarritz/Anglet/Bayonne",
+          "country": "FR",
+          "name": "Biarritz-Anglet-Bayonne Airport"
+        },
+        {
+          "code": "BIO",
+          "city": "Bilbao",
+          "country": "ES",
+          "name": "Bilbao Airport"
+        },
+        {
+          "code": "BHX",
+          "city": "Birmingham",
+          "country": "GB",
+          "name": "Birmingham International Airport"
+        },
+        {
+          "code": "BLQ",
+          "city": "Bologna",
+          "country": "IT",
+          "name": "Bologna / Borgo Panigale Airport"
+        },
+        {
+          "code": "BOD",
+          "city": "Bordeaux/Merignac",
+          "country": "FR",
+          "name": "Bordeaux-Merignac (BA 106) Airport"
+        },
+        {
+          "code": "BOS",
+          "city": "Boston",
+          "country": "US",
+          "name": "General Edward Lawrence Logan International Airport"
+        },
+        {
+          "code": "BTS",
+          "city": "Bratislava",
+          "country": "SK",
+          "name": "M. R. Stefanik Airport"
+        },
+        {
+          "code": "BES",
+          "city": "Brest/Guipavas",
+          "country": "FR",
+          "name": "Brest Bretagne Airport"
+        },
+        {
+          "code": "BDS",
+          "city": "Brindisi",
+          "country": "IT",
+          "name": "Brindisi / Casale Airport"
+        },
+        {
+          "code": "BRS",
+          "city": "Bristol",
+          "country": "GB",
+          "name": "Bristol International Airport"
+        },
+        {
+          "code": "BRU",
+          "city": "Brussels",
+          "country": "BE",
+          "name": "Brussels Airport"
+        },
+        {
+          "code": "OTP",
+          "city": "Bucharest",
+          "country": "RO",
+          "name": "Henri Coanda International Airport"
+        },
+        {
+          "code": "BUD",
+          "city": "Budapest",
+          "country": "HU",
+          "name": "Budapest Ferenc Liszt International Airport"
+        },
+        {
+          "code": "BOJ",
+          "city": "Burgas",
+          "country": "BG",
+          "name": "Burgas Airport"
+        },
+        {
+          "code": "BZG",
+          "city": "Bydgoszcz",
+          "country": "PL",
+          "name": "Bydgoszcz Ignacy Jan Paderewski Airport"
+        },
+        {
+          "code": "CAG",
+          "city": "Cagliari",
+          "country": "IT",
+          "name": "Cagliari / Elmas Airport"
+        },
+        {
+          "code": "CAI",
+          "city": "Cairo",
+          "country": "EG",
+          "name": "Cairo International Airport"
+        },
+        {
+          "code": "YYC",
+          "city": "Calgary",
+          "country": "CA",
+          "name": "Calgary International Airport"
+        },
+        {
+          "code": "CUN",
+          "city": "Cancun",
+          "country": "MX",
+          "name": "Cancun International Airport"
+        },
+        {
+          "code": "CCF",
+          "city": "Carcassonne/Salvaza",
+          "country": "FR",
+          "name": "Carcassonne Airport"
+        },
+        {
+          "code": "CWL",
+          "city": "Cardiff",
+          "country": "GB",
+          "name": "Cardiff International Airport"
+        },
+        {
+          "code": "CTA",
+          "city": "Catania",
+          "country": "IT",
+          "name": "Catania / Fontanarossa Airport"
+        },
+        {
+          "code": "CHQ",
+          "city": "Souda",
+          "country": "GR",
+          "name": "Chania International Airport"
+        },
+        {
+          "code": "CLT",
+          "city": "Charlotte",
+          "country": "US",
+          "name": "Charlotte/Douglas International Airport"
+        },
+        {
+          "code": "ORD",
+          "city": "Chicago",
+          "country": "US",
+          "name": "Chicago O'Hare International Airport"
+        },
+        {
+          "code": "RMO",
+          "city": "Chi\u0219in\u0103u",
+          "country": "MD",
+          "name": "Chi\u0219in\u0103u International Airport"
+        },
+        {
+          "code": "CLE",
+          "city": "Cleveland",
+          "country": "US",
+          "name": "Cleveland-Hopkins International Airport"
+        },
+        {
+          "code": "CLJ",
+          "city": "Cluj-Napoca",
+          "country": "RO",
+          "name": "Cluj-Napoca International Airport"
+        },
+        {
+          "code": "CGN",
+          "city": "Cologne",
+          "country": "DE",
+          "name": "Cologne Bonn Airport"
+        },
+        {
+          "code": "CPH",
+          "city": "Copenhagen",
+          "country": "DK",
+          "name": "Copenhagen Kastrup Airport"
+        },
+        {
+          "code": "CFU",
+          "city": "Kerkyra Island",
+          "country": "GR",
+          "name": "Ioannis Kapodistrias International Airport"
+        },
+        {
+          "code": "DLM",
+          "city": "Dalaman",
+          "country": "TR",
+          "name": "Dalaman International Airport"
+        },
+        {
+          "code": "DFW",
+          "city": "Dallas-Fort Worth",
+          "country": "US",
+          "name": "Dallas-Fort Worth International Airport"
+        },
+        {
+          "code": "DTW",
+          "city": "Detroit",
+          "country": "US",
+          "name": "Detroit Metro Wayne County Airport"
+        },
+        {
+          "code": "DOH",
+          "city": "Doha",
+          "country": "QA",
+          "name": "Hamad International Airport"
+        },
+        {
+          "code": "CFN",
+          "city": "Donegal",
+          "country": "IE",
+          "name": "Donegal Airport"
+        },
+        {
+          "code": "DXB",
+          "city": "Dubai",
+          "country": "AE",
+          "name": "Dubai International Airport"
+        },
+        {
+          "code": "DBV",
+          "city": "Dubrovnik",
+          "country": "HR",
+          "name": "Dubrovnik Airport"
+        },
+        {
+          "code": "DUS",
+          "city": "Dusseldorf",
+          "country": "DE",
+          "name": "Dusseldorf International Airport"
+        },
+        {
+          "code": "EMA",
+          "city": "Nottingham",
+          "country": "GB",
+          "name": "East Midlands Airport"
+        },
+        {
+          "code": "EDI",
+          "city": "Edinburgh",
+          "country": "GB",
+          "name": "Edinburgh Airport"
+        },
+        {
+          "code": "EIN",
+          "city": "Eindhoven",
+          "country": "NL",
+          "name": "Eindhoven Airport"
+        },
+        {
+          "code": "EXT",
+          "city": "Exeter",
+          "country": "GB",
+          "name": "Exeter International Airport"
+        },
+        {
+          "code": "FAO",
+          "city": "Faro",
+          "country": "PT",
+          "name": "Faro Airport"
+        },
+        {
+          "code": "FRA",
+          "city": "Frankfurt am Main",
+          "country": "DE",
+          "name": "Frankfurt am Main International Airport"
+        },
+        {
+          "code": "FUE",
+          "city": "Fuerteventura Island",
+          "country": "ES",
+          "name": "Fuerteventura Airport"
+        },
+        {
+          "code": "FNC",
+          "city": "Funchal",
+          "country": "PT",
+          "name": "Madeira Airport"
+        },
+        {
+          "code": "GDN",
+          "city": "Gda\u0144sk",
+          "country": "PL",
+          "name": "Gda\u0144sk Lech Wa\u0142\u0119sa Airport"
+        },
+        {
+          "code": "GVA",
+          "city": "Geneva",
+          "country": "CH",
+          "name": "Geneva Cointrin International Airport"
+        },
+        {
+          "code": "GLA",
+          "city": "Glasgow",
+          "country": "GB",
+          "name": "Glasgow International Airport"
+        },
+        {
+          "code": "LPA",
+          "city": "Gran Canaria Island",
+          "country": "ES",
+          "name": "Gran Canaria Airport"
+        },
+        {
+          "code": "GCI",
+          "city": "Saint Peter Port",
+          "country": "GG",
+          "name": "Guernsey Airport"
+        },
+        {
+          "code": "YHZ",
+          "city": "Halifax",
+          "country": "CA",
+          "name": "Halifax Robert L. Stanfield International Airport"
+        },
+        {
+          "code": "HAM",
+          "city": "Hamburg",
+          "country": "DE",
+          "name": "Hamburg Airport"
+        },
+        {
+          "code": "HFD",
+          "city": "Hartford",
+          "country": "US",
+          "name": "Hartford-Brainard Airport"
+        },
+        {
+          "code": "HEL",
+          "city": "Helsinki",
+          "country": "FI",
+          "name": "Helsinki Vantaa Airport"
+        },
+        {
+          "code": "HER",
+          "city": "Heraklion",
+          "country": "GR",
+          "name": "Heraklion International Nikos Kazantzakis Airport"
+        },
+        {
+          "code": "IAS",
+          "city": "Iasi",
+          "country": "RO",
+          "name": "Iasi Airport"
+        },
+        {
+          "code": "IBZ",
+          "city": "Ibiza",
+          "country": "ES",
+          "name": "Ibiza Airport"
+        },
+        {
+          "code": "IND",
+          "city": "Indianapolis",
+          "country": "US",
+          "name": "Indianapolis International Airport"
+        },
+        {
+          "code": "INV",
+          "city": "Inverness",
+          "country": "GB",
+          "name": "Inverness Airport"
+        },
+        {
+          "code": "IOM",
+          "city": "Castletown",
+          "country": "IM",
+          "name": "Isle of Man Airport"
+        },
+        {
+          "code": "IST",
+          "city": "Arnavutk\u00f6y, Istanbul",
+          "country": "TR",
+          "name": "Istanbul Airport"
+        },
+        {
+          "code": "ADB",
+          "city": "Izmir",
+          "country": "TR",
+          "name": "Adnan Menderes International Airport"
+        },
+        {
+          "code": "KTW",
+          "city": "Katowice",
+          "country": "PL",
+          "name": "Katowice International Airport"
+        },
+        {
+          "code": "KUN",
+          "city": "Kaunas",
+          "country": "LT",
+          "name": "Kaunas International Airport"
+        },
+        {
+          "code": "KIR",
+          "city": "Killarney",
+          "country": "IE",
+          "name": "Kerry Airport"
+        },
+        {
+          "code": "PLQ",
+          "city": "Palanga",
+          "country": "LT",
+          "name": "Palanga International Airport"
+        },
+        {
+          "code": "KOS",
+          "city": "Sihanukville",
+          "country": "KH",
+          "name": "Sihanoukville International Airport"
+        },
+        {
+          "code": "KSC",
+          "city": "Kosice",
+          "country": "SK",
+          "name": "Kosice Airport"
+        },
+        {
+          "code": "KRK",
+          "city": "Krak\u00f3w",
+          "country": "PL",
+          "name": "John Paul II International Airport Krak\u00f3w-Balice Airport"
+        },
+        {
+          "code": "LRH",
+          "city": "La Rochelle/Ile de Re",
+          "country": "FR",
+          "name": "La Rochelle-Ile de Re Airport"
+        },
+        {
+          "code": "ACE",
+          "city": "Lanzarote Island",
+          "country": "ES",
+          "name": "Lanzarote Airport"
+        },
+        {
+          "code": "LAS",
+          "city": "Las Vegas",
+          "country": "US",
+          "name": "Harry Reid International Airport"
+        },
+        {
+          "code": "LBA",
+          "city": "Leeds",
+          "country": "GB",
+          "name": "Leeds Bradford Airport"
+        },
+        {
+          "code": "LIS",
+          "city": "Lisbon",
+          "country": "PT",
+          "name": "Lisbon Portela Airport"
+        },
+        {
+          "code": "LPL",
+          "city": "Liverpool",
+          "country": "GB",
+          "name": "Liverpool John Lennon Airport"
+        },
+        {
+          "code": "LCJ",
+          "city": "\u0141\u00f3d\u017a",
+          "country": "PL",
+          "name": "\u0141\u00f3d\u017a W\u0142adys\u0142aw Reymont Airport"
+        },
+        {
+          "code": "LHR",
+          "city": "London",
+          "country": "GB",
+          "name": "London Heathrow Airport"
+        },
+        {
+          "code": "LAX",
+          "city": "Los Angeles",
+          "country": "US",
+          "name": "Los Angeles International Airport"
+        },
+        {
+          "code": "LDE",
+          "city": "Tarbes/Lourdes/Pyrenees",
+          "country": "FR",
+          "name": "Tarbes-Lourdes-Pyrenees Airport"
+        },
+        {
+          "code": "LUZ",
+          "city": "Lublin",
+          "country": "PL",
+          "name": "Lublin Airport"
+        },
+        {
+          "code": "LUX",
+          "city": "Luxembourg",
+          "country": "LU",
+          "name": "Luxembourg-Findel International Airport"
+        },
+        {
+          "code": "LYS",
+          "city": "Lyon",
+          "country": "FR",
+          "name": "Lyon Saint-Exupery Airport"
+        },
+        {
+          "code": "MAD",
+          "city": "Madrid",
+          "country": "ES",
+          "name": "Madrid Barajas International Airport"
+        },
+        {
+          "code": "AGP",
+          "city": "Malaga",
+          "country": "ES",
+          "name": "Malaga Airport"
+        },
+        {
+          "code": "MLA",
+          "city": "Luqa",
+          "country": "MT",
+          "name": "Luqa Airport"
+        },
+        {
+          "code": "MAN",
+          "city": "Manchester",
+          "country": "GB",
+          "name": "Manchester Airport"
+        },
+        {
+          "code": "RAK",
+          "city": "Marrakech",
+          "country": "MA",
+          "name": "Menara Airport"
+        },
+        {
+          "code": "MRS",
+          "city": "Marseille",
+          "country": "FR",
+          "name": "Marseille Provence Airport"
+        },
+        {
+          "code": "FMM",
+          "city": "Memmingen",
+          "country": "DE",
+          "name": "Memmingen Allgau Airport"
+        },
+        {
+          "code": "MAH",
+          "city": "Menorca Island",
+          "country": "ES",
+          "name": "Menorca Airport"
+        },
+        {
+          "code": "MIA",
+          "city": "Miami",
+          "country": "US",
+          "name": "Miami International Airport"
+        },
+        {
+          "code": "MXP",
+          "city": "Milan",
+          "country": "IT",
+          "name": "Malpensa International Airport"
+        },
+        {
+          "code": "BJV",
+          "city": "Bodrum",
+          "country": "TR",
+          "name": "Milas Bodrum International Airport"
+        },
+        {
+          "code": "MSP",
+          "city": "Minneapolis",
+          "country": "US",
+          "name": "Minneapolis-St Paul International/Wold-Chamberlain Airport"
+        },
+        {
+          "code": "MPL",
+          "city": "Montpellier/Mediterranee",
+          "country": "FR",
+          "name": "Montpellier-Mediterranee Airport"
+        },
+        {
+          "code": "YUL",
+          "city": "Dorval",
+          "country": "CA",
+          "name": "Montr\u00e9al-Pierre Elliott Trudeau International Airport"
+        },
+        {
+          "code": "MUC",
+          "city": "Munich",
+          "country": "DE",
+          "name": "Munich International Airport"
+        },
+        {
+          "code": "RMU",
+          "city": "Corvera",
+          "country": "ES",
+          "name": "Regi\u00f3n de Murcia International Airport"
+        },
+        {
+          "code": "NTE",
+          "city": "Nantes",
+          "country": "FR",
+          "name": "Nantes Atlantique Airport"
+        },
+        {
+          "code": "NAP",
+          "city": "Napoli",
+          "country": "IT",
+          "name": "Napoli / Capodichino International Airport"
+        },
+        {
+          "code": "BNA",
+          "city": "Nashville",
+          "country": "US",
+          "name": "Nashville International Airport"
+        },
+        {
+          "code": "EWR",
+          "city": "Newark",
+          "country": "US",
+          "name": "Newark Liberty International Airport"
+        },
+        {
+          "code": "JFK",
+          "city": "New York",
+          "country": "US",
+          "name": "John F Kennedy International Airport"
+        },
+        {
+          "code": "NCL",
+          "city": "Newcastle",
+          "country": "GB",
+          "name": "Newcastle Airport"
+        },
+        {
+          "code": "NQY",
+          "city": "Newquay",
+          "country": "GB",
+          "name": "Newquay Cornwall Airport"
+        },
+        {
+          "code": "NCE",
+          "city": "Nice",
+          "country": "FR",
+          "name": "Nice-Cote d'Azur Airport"
+        },
+        {
+          "code": "FNI",
+          "city": "Nimes/Garons",
+          "country": "FR",
+          "name": "Nimes-Arles-Camargue Airport"
+        },
+        {
+          "code": "OLB",
+          "city": "Olbia",
+          "country": "IT",
+          "name": "Olbia / Costa Smeralda Airport"
+        },
+        {
+          "code": "MCO",
+          "city": "Orlando",
+          "country": "US",
+          "name": "Orlando International Airport"
+        },
+        {
+          "code": "OSL",
+          "city": "Oslo",
+          "country": "NO",
+          "name": "Oslo Gardermoen Airport"
+        },
+        {
+          "code": "PMO",
+          "city": "Palermo",
+          "country": "IT",
+          "name": "Palermo / Punta Raisi Airport"
+        },
+        {
+          "code": "PMI",
+          "city": "Palma De Mallorca",
+          "country": "ES",
+          "name": "Palma De Mallorca Airport"
+        },
+        {
+          "code": "PFO",
+          "city": "Paphos",
+          "country": "CY",
+          "name": "Paphos International Airport"
+        },
+        {
+          "code": "CDG",
+          "city": "Paris",
+          "country": "FR",
+          "name": "Charles de Gaulle International Airport"
+        },
+        {
+          "code": "PGF",
+          "city": "Perpignan/Rivesaltes",
+          "country": "FR",
+          "name": "Perpignan-Rivesaltes (Llabanere) Airport"
+        },
+        {
+          "code": "PHL",
+          "city": "Philadelphia",
+          "country": "US",
+          "name": "Philadelphia International Airport"
+        },
+        {
+          "code": "PSA",
+          "city": "Pisa",
+          "country": "IT",
+          "name": "Pisa / San Giusto - Galileo Galilei International Airport"
+        },
+        {
+          "code": "PIT",
+          "city": "Pittsburgh",
+          "country": "US",
+          "name": "Pittsburgh International Airport"
+        },
+        {
+          "code": "OPO",
+          "city": "Porto",
+          "country": "PT",
+          "name": "Francisco de S\u00e1 Carneiro Airport"
+        },
+        {
+          "code": "POZ",
+          "city": "Pozna\u0144",
+          "country": "PL",
+          "name": "Pozna\u0144-\u0141awica Airport"
+        },
+        {
+          "code": "PRG",
+          "city": "Prague",
+          "country": "CZ",
+          "name": "V\u00e1clav Havel Airport"
+        },
+        {
+          "code": "RBA",
+          "city": "Rabat",
+          "country": "MA",
+          "name": "Rabat-Sale Airport"
+        },
+        {
+          "code": "RDU",
+          "city": "Raleigh/Durham",
+          "country": "US",
+          "name": "Raleigh-Durham International Airport"
+        },
+        {
+          "code": "RNS",
+          "city": "Rennes/Saint-Jacques",
+          "country": "FR",
+          "name": "Rennes-Saint-Jacques Airport"
+        },
+        {
+          "code": "KEF",
+          "city": "Reykjavik",
+          "country": "IS",
+          "name": "Keflavik International Airport"
+        },
+        {
+          "code": "RHO",
+          "city": "Rodes Island",
+          "country": "GR",
+          "name": "Diagoras Airport"
+        },
+        {
+          "code": "RIX",
+          "city": "Riga",
+          "country": "LV",
+          "name": "Riga International Airport"
+        },
+        {
+          "code": "RDZ",
+          "city": "Rodez/Marcillac",
+          "country": "FR",
+          "name": "Rodez-Marcillac Airport"
+        },
+        {
+          "code": "FCO",
+          "city": "Rome",
+          "country": "IT",
+          "name": "Leonardo Da Vinci (Fiumicino) International Airport"
+        },
+        {
+          "code": "RVN",
+          "city": "Rovaniemi",
+          "country": "FI",
+          "name": "Rovaniemi Airport"
+        },
+        {
+          "code": "RZE",
+          "city": "Rzeszow",
+          "country": "PL",
+          "name": "Rzeszow-Jasionka Airport"
+        },
+        {
+          "code": "JER",
+          "city": "Saint Helier",
+          "country": "JE",
+          "name": "Jersey Airport"
+        },
+        {
+          "code": "SZG",
+          "city": "Salzburg",
+          "country": "AT",
+          "name": "Salzburg Airport"
+        },
+        {
+          "code": "SFO",
+          "city": "San Francisco",
+          "country": "US",
+          "name": "San Francisco International Airport"
+        },
+        {
+          "code": "SDR",
+          "city": "Santander",
+          "country": "ES",
+          "name": "Santander Airport"
+        },
+        {
+          "code": "SCQ",
+          "city": "Santiago de Compostela",
+          "country": "ES",
+          "name": "Santiago de Compostela Airport"
+        },
+        {
+          "code": "JTR",
+          "city": "Santorini Island",
+          "country": "GR",
+          "name": "Santorini Airport"
+        },
+        {
+          "code": "SEA",
+          "city": "Seattle",
+          "country": "US",
+          "name": "Seattle-Tacoma International Airport"
+        },
+        {
+          "code": "SVQ",
+          "city": "Sevilla",
+          "country": "ES",
+          "name": "Sevilla Airport"
+        },
+        {
+          "code": "PVG",
+          "city": "Shanghai",
+          "country": "CN",
+          "name": "Shanghai Pudong International Airport"
+        },
+        {
+          "code": "SOF",
+          "city": "Sofia",
+          "country": "BG",
+          "name": "Sofia Airport"
+        },
+        {
+          "code": "SOU",
+          "city": "Southampton",
+          "country": "GB",
+          "name": "Southampton Airport"
+        },
+        {
+          "code": "SPU",
+          "city": "Split",
+          "country": "HR",
+          "name": "Split Airport"
+        },
+        {
+          "code": "YYT",
+          "city": "Saint John",
+          "country": "CA",
+          "name": "St. John's International Airport"
+        },
+        {
+          "code": "ARN",
+          "city": "Stockholm",
+          "country": "SE",
+          "name": "Stockholm-Arlanda Airport"
+        },
+        {
+          "code": "STR",
+          "city": "Stuttgart",
+          "country": "DE",
+          "name": "Stuttgart Airport"
+        },
+        {
+          "code": "SZZ",
+          "city": "Goleniow",
+          "country": "PL",
+          "name": "Szczecin-Goleniow Solidarno\u015b\u0107 Airport"
+        },
+        {
+          "code": "TLL",
+          "city": "Tallinn",
+          "country": "EE",
+          "name": "Tallinn Airport"
+        },
+        {
+          "code": "TFS",
+          "city": "Tenerife Island",
+          "country": "ES",
+          "name": "Tenerife South Airport"
+        },
+        {
+          "code": "SKG",
+          "city": "Thessaloniki",
+          "country": "GR",
+          "name": "Thessaloniki Macedonia International Airport"
+        },
+        {
+          "code": "TIA",
+          "city": "Tirana",
+          "country": "AL",
+          "name": "Tirana International Airport Mother Teresa"
+        },
+        {
+          "code": "YYZ",
+          "city": "Mississauga",
+          "country": "CA",
+          "name": "Toronto Pearson International Airport"
+        },
+        {
+          "code": "TLS",
+          "city": "Toulouse/Blagnac",
+          "country": "FR",
+          "name": "Toulouse-Blagnac Airport"
+        },
+        {
+          "code": "TUF",
+          "city": "Tours/Val de Loire (Loire Valley)",
+          "country": "FR",
+          "name": "Tours-Val-de-Loire Airport"
+        },
+        {
+          "code": "TRS",
+          "city": "Trieste",
+          "country": "IT",
+          "name": "Trieste / Ronchi Dei Legionari"
+        },
+        {
+          "code": "TOS",
+          "city": "Troms\u00f8",
+          "country": "NO",
+          "name": "Troms\u00f8 Airport"
+        },
+        {
+          "code": "TRN",
+          "city": "Torino",
+          "country": "IT",
+          "name": "Torino / Caselle International Airport"
+        },
+        {
+          "code": "VLC",
+          "city": "Valencia",
+          "country": "ES",
+          "name": "Valencia Airport"
+        },
+        {
+          "code": "YVR",
+          "city": "Richmond",
+          "country": "CA",
+          "name": "Vancouver International Airport"
+        },
+        {
+          "code": "VCE",
+          "city": "Venezia",
+          "country": "IT",
+          "name": "Venezia / Tessera -  Marco Polo Airport"
+        },
+        {
+          "code": "VRN",
+          "city": "Verona",
+          "country": "IT",
+          "name": "Verona / Villafranca Airport"
+        },
+        {
+          "code": "VIE",
+          "city": "Vienna",
+          "country": "AT",
+          "name": "Vienna International Airport"
+        },
+        {
+          "code": "VNO",
+          "city": "Vilnius",
+          "country": "LT",
+          "name": "Vilnius International Airport"
+        },
+        {
+          "code": "WAW",
+          "city": "Warsaw",
+          "country": "PL",
+          "name": "Warsaw Chopin Airport"
+        },
+        {
+          "code": "IAD",
+          "city": "Washington",
+          "country": "US",
+          "name": "Washington Dulles International Airport"
+        },
+        {
+          "code": "WRO",
+          "city": "Wroc\u0142aw",
+          "country": "PL",
+          "name": "Copernicus Wroc\u0142aw Airport"
+        },
+        {
+          "code": "ZAD",
+          "city": "Zadar",
+          "country": "HR",
+          "name": "Zemunik Airport"
+        },
+        {
+          "code": "ZAG",
+          "city": "Zagreb",
+          "country": "HR",
+          "name": "Zagreb Airport"
+        },
+        {
+          "code": "ZTH",
+          "city": "Zakynthos Island",
+          "country": "GR",
+          "name": "Dionysios Solomos Airport"
+        },
+        {
+          "code": "ZRH",
+          "city": "Zurich",
+          "country": "CH",
+          "name": "Zurich Airport"
+        }
+      ]
+    },
+    "NOC": {
+      "routes": [
+        {
+          "code": "STN",
+          "city": "London",
+          "country": "GB",
+          "name": "London Stansted Airport"
+        },
+        {
+          "code": "XRY",
+          "city": "Jerez de la Forntera",
+          "country": "ES",
+          "name": "Jerez Airport"
+        },
+        {
+          "code": "LHR",
+          "city": "London",
+          "country": "GB",
+          "name": "London Heathrow Airport"
+        },
+        {
+          "code": "OMO",
+          "city": "Mostar",
+          "country": "BA",
+          "name": "Mostar International Airport"
+        },
+        {
+          "code": "LDE",
+          "city": "Tarbes/Lourdes/Pyrenees",
+          "country": "FR",
+          "name": "Tarbes-Lourdes-Pyrenees Airport"
+        },
+        {
+          "code": "LTN",
+          "city": "London",
+          "country": "GB",
+          "name": "London Luton Airport"
+        },
+        {
+          "code": "MXP",
+          "city": "Milan",
+          "country": "IT",
+          "name": "Malpensa International Airport"
+        },
+        {
+          "code": "FCO",
+          "city": "Rome",
+          "country": "IT",
+          "name": "Leonardo Da Vinci (Fiumicino) International Airport"
+        },
+        {
+          "code": "ACE",
+          "city": "Lanzarote Island",
+          "country": "ES",
+          "name": "Lanzarote Airport"
+        },
+        {
+          "code": "LPL",
+          "city": "Liverpool",
+          "country": "GB",
+          "name": "Liverpool John Lennon Airport"
+        },
+        {
+          "code": "BRS",
+          "city": "Bristol",
+          "country": "GB",
+          "name": "Bristol International Airport"
+        },
+        {
+          "code": "EDI",
+          "city": "Edinburgh",
+          "country": "GB",
+          "name": "Edinburgh Airport"
+        },
+        {
+          "code": "GRQ",
+          "city": "Groningen",
+          "country": "NL",
+          "name": "Eelde Airport"
+        },
+        {
+          "code": "MAN",
+          "city": "Manchester",
+          "country": "GB",
+          "name": "Manchester Airport"
+        },
+        {
+          "code": "BHX",
+          "city": "Birmingham",
+          "country": "GB",
+          "name": "Birmingham International Airport"
+        },
+        {
+          "code": "TFS",
+          "city": "Tenerife Island",
+          "country": "ES",
+          "name": "Tenerife South Airport"
+        },
+        {
+          "code": "CGN",
+          "city": "Cologne",
+          "country": "DE",
+          "name": "Cologne Bonn Airport"
+        },
+        {
+          "code": "EMA",
+          "city": "Nottingham",
+          "country": "GB",
+          "name": "East Midlands Airport"
+        },
+        {
+          "code": "AGP",
+          "city": "Malaga",
+          "country": "ES",
+          "name": "Malaga Airport"
+        },
+        {
+          "code": "PMI",
+          "city": "Palma De Mallorca",
+          "country": "ES",
+          "name": "Palma De Mallorca Airport"
+        },
+        {
+          "code": "FAO",
+          "city": "Faro",
+          "country": "PT",
+          "name": "Faro Airport"
+        },
+        {
+          "code": "ALC",
+          "city": "Alicante",
+          "country": "ES",
+          "name": "Alicante International Airport"
+        },
+        {
+          "code": "BCN",
+          "city": "Barcelona",
+          "country": "ES",
+          "name": "Barcelona International Airport"
+        }
+      ]
+    },
+    "SNN": {
+      "routes": [
+        {
+          "code": "ALC",
+          "city": "Alicante",
+          "country": "ES",
+          "name": "Alicante International Airport"
+        },
+        {
+          "code": "GRO",
+          "city": "Girona",
+          "country": "ES",
+          "name": "Girona Airport"
+        },
+        {
+          "code": "REU",
+          "city": "Reus",
+          "country": "ES",
+          "name": "Reus Air Base"
+        },
+        {
+          "code": "BZR",
+          "city": "Beziers/Vias",
+          "country": "FR",
+          "name": "Beziers-Vias Airport"
+        },
+        {
+          "code": "BHX",
+          "city": "Birmingham",
+          "country": "GB",
+          "name": "Birmingham International Airport"
+        },
+        {
+          "code": "BOS",
+          "city": "Boston",
+          "country": "US",
+          "name": "General Edward Lawrence Logan International Airport"
+        },
+        {
+          "code": "BUD",
+          "city": "Budapest",
+          "country": "HU",
+          "name": "Budapest Ferenc Liszt International Airport"
+        },
+        {
+          "code": "ORD",
+          "city": "Chicago",
+          "country": "US",
+          "name": "Chicago O'Hare International Airport"
+        },
+        {
+          "code": "CFU",
+          "city": "Kerkyra Island",
+          "country": "GR",
+          "name": "Ioannis Kapodistrias International Airport"
+        },
+        {
+          "code": "EDI",
+          "city": "Edinburgh",
+          "country": "GB",
+          "name": "Edinburgh Airport"
+        },
+        {
+          "code": "FAO",
+          "city": "Faro",
+          "country": "PT",
+          "name": "Faro Airport"
+        },
+        {
+          "code": "FRA",
+          "city": "Frankfurt am Main",
+          "country": "DE",
+          "name": "Frankfurt am Main International Airport"
+        },
+        {
+          "code": "FUE",
+          "city": "Fuerteventura Island",
+          "country": "ES",
+          "name": "Fuerteventura Airport"
+        },
+        {
+          "code": "LPA",
+          "city": "Gran Canaria Island",
+          "country": "ES",
+          "name": "Gran Canaria Airport"
+        },
+        {
+          "code": "KUN",
+          "city": "Kaunas",
+          "country": "LT",
+          "name": "Kaunas International Airport"
+        },
+        {
+          "code": "KRK",
+          "city": "Krak\u00f3w",
+          "country": "PL",
+          "name": "John Paul II International Airport Krak\u00f3w-Balice Airport"
+        },
+        {
+          "code": "ACE",
+          "city": "Lanzarote Island",
+          "country": "ES",
+          "name": "Lanzarote Airport"
+        },
+        {
+          "code": "RVN",
+          "city": "Rovaniemi",
+          "country": "FI",
+          "name": "Rovaniemi Airport"
+        },
+        {
+          "code": "LPL",
+          "city": "Liverpool",
+          "country": "GB",
+          "name": "Liverpool John Lennon Airport"
+        },
+        {
+          "code": "LHR",
+          "city": "London",
+          "country": "GB",
+          "name": "London Heathrow Airport"
+        },
+        {
+          "code": "FNC",
+          "city": "Funchal",
+          "country": "PT",
+          "name": "Madeira Airport"
+        },
+        {
+          "code": "MAD",
+          "city": "Madrid",
+          "country": "ES",
+          "name": "Madrid Barajas International Airport"
+        },
+        {
+          "code": "AGP",
+          "city": "Malaga",
+          "country": "ES",
+          "name": "Malaga Airport"
+        },
+        {
+          "code": "MLA",
+          "city": "Luqa",
+          "country": "MT",
+          "name": "Luqa Airport"
+        },
+        {
+          "code": "MAN",
+          "city": "Manchester",
+          "country": "GB",
+          "name": "Manchester Airport"
+        },
+        {
+          "code": "MXP",
+          "city": "Milan",
+          "country": "IT",
+          "name": "Malpensa International Airport"
+        },
+        {
+          "code": "NAP",
+          "city": "Napoli",
+          "country": "IT",
+          "name": "Napoli / Capodichino International Airport"
+        },
+        {
+          "code": "JFK",
+          "city": "New York",
+          "country": "US",
+          "name": "John F Kennedy International Airport"
+        },
+        {
+          "code": "PMI",
+          "city": "Palma De Mallorca",
+          "country": "ES",
+          "name": "Palma De Mallorca Airport"
+        },
+        {
+          "code": "CDG",
+          "city": "Paris",
+          "country": "FR",
+          "name": "Charles de Gaulle International Airport"
+        },
+        {
+          "code": "OPO",
+          "city": "Porto",
+          "country": "PT",
+          "name": "Francisco de S\u00e1 Carneiro Airport"
+        },
+        {
+          "code": "POZ",
+          "city": "Pozna\u0144",
+          "country": "PL",
+          "name": "Pozna\u0144-\u0141awica Airport"
+        },
+        {
+          "code": "FCO",
+          "city": "Rome",
+          "country": "IT",
+          "name": "Leonardo Da Vinci (Fiumicino) International Airport"
+        },
+        {
+          "code": "YYZ",
+          "city": "Mississauga",
+          "country": "CA",
+          "name": "Toronto Pearson International Airport"
+        },
+        {
+          "code": "TFS",
+          "city": "Tenerife Island",
+          "country": "ES",
+          "name": "Tenerife South Airport"
+        },
+        {
+          "code": "TRN",
+          "city": "Torino",
+          "country": "IT",
+          "name": "Torino / Caselle International Airport"
+        },
+        {
+          "code": "WAW",
+          "city": "Warsaw",
+          "country": "PL",
+          "name": "Warsaw Chopin Airport"
+        },
+        {
+          "code": "WRO",
+          "city": "Wroc\u0142aw",
+          "country": "PL",
+          "name": "Copernicus Wroc\u0142aw Airport"
+        }
+      ]
+    },
+    "LDY": {
+      "routes": [
+        {
+          "code": "GLA",
+          "city": "Glasgow",
+          "country": "GB",
+          "name": "Glasgow International Airport"
+        },
+        {
+          "code": "LHR",
+          "city": "London",
+          "country": "GB",
+          "name": "London Heathrow Airport"
+        },
+        {
+          "code": "VRN",
+          "city": "Verona",
+          "country": "IT",
+          "name": "Verona / Villafranca Airport"
+        },
+        {
+          "code": "BHX",
+          "city": "Birmingham",
+          "country": "GB",
+          "name": "Birmingham International Airport"
+        },
+        {
+          "code": "LPL",
+          "city": "Liverpool",
+          "country": "GB",
+          "name": "Liverpool John Lennon Airport"
+        },
+        {
+          "code": "RVN",
+          "city": "Rovaniemi",
+          "country": "FI",
+          "name": "Rovaniemi Airport"
+        },
+        {
+          "code": "EDI",
+          "city": "Edinburgh",
+          "country": "GB",
+          "name": "Edinburgh Airport"
+        },
+        {
+          "code": "OMO",
+          "city": "Mostar",
+          "country": "BA",
+          "name": "Mostar International Airport"
+        },
+        {
+          "code": "LDE",
+          "city": "Tarbes/Lourdes/Pyrenees",
+          "country": "FR",
+          "name": "Tarbes-Lourdes-Pyrenees Airport"
+        },
+        {
+          "code": "MAN",
+          "city": "Manchester",
+          "country": "GB",
+          "name": "Manchester Airport"
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,947 @@
+[
+  {
+    "code": "ALC",
+    "city": "Alicante",
+    "country": "ES",
+    "region": "europe",
+    "priority": 1
+  },
+  {
+    "code": "AGP",
+    "city": "Malaga",
+    "country": "ES",
+    "region": "europe",
+    "priority": 2
+  },
+  {
+    "code": "BCN",
+    "city": "Barcelona",
+    "country": "ES",
+    "region": "europe",
+    "priority": 3
+  },
+  {
+    "code": "PMI",
+    "city": "Palma De Mallorca",
+    "country": "ES",
+    "region": "europe",
+    "priority": 4
+  },
+  {
+    "code": "TFS",
+    "city": "Tenerife Island",
+    "country": "ES",
+    "region": "europe",
+    "priority": 5
+  },
+  {
+    "code": "LPA",
+    "city": "Gran Canaria Island",
+    "country": "ES",
+    "region": "europe",
+    "priority": 6
+  },
+  {
+    "code": "ACE",
+    "city": "Lanzarote Island",
+    "country": "ES",
+    "region": "europe",
+    "priority": 7
+  },
+  {
+    "code": "LIS",
+    "city": "Lisbon",
+    "country": "PT",
+    "region": "europe",
+    "priority": 8
+  },
+  {
+    "code": "FAO",
+    "city": "Faro",
+    "country": "PT",
+    "region": "europe",
+    "priority": 9
+  },
+  {
+    "code": "MAD",
+    "city": "Madrid",
+    "country": "ES",
+    "region": "europe",
+    "priority": 10
+  },
+  {
+    "code": "AMS",
+    "city": "Amsterdam",
+    "country": "NL",
+    "region": "europe",
+    "priority": 11
+  },
+  {
+    "code": "CDG",
+    "city": "Paris",
+    "country": "FR",
+    "region": "europe",
+    "priority": 12
+  },
+  {
+    "code": "FCO",
+    "city": "Rome",
+    "country": "IT",
+    "region": "europe",
+    "priority": 13
+  },
+  {
+    "code": "MXP",
+    "city": "Milan",
+    "country": "IT",
+    "region": "europe",
+    "priority": 14
+  },
+  {
+    "code": "RAK",
+    "city": "Marrakech",
+    "country": "MA",
+    "region": "africa",
+    "priority": 15
+  },
+  {
+    "code": "OPO",
+    "city": "Porto",
+    "country": "PT",
+    "region": "europe",
+    "priority": 20
+  },
+  {
+    "code": "IBZ",
+    "city": "Ibiza",
+    "country": "ES",
+    "region": "europe",
+    "priority": 21
+  },
+  {
+    "code": "TFN",
+    "city": "Tenerife Island",
+    "country": "ES",
+    "region": "europe",
+    "priority": 22
+  },
+  {
+    "code": "FUE",
+    "city": "Fuerteventura Island",
+    "country": "ES",
+    "region": "europe",
+    "priority": 23
+  },
+  {
+    "code": "FNC",
+    "city": "Funchal",
+    "country": "PT",
+    "region": "europe",
+    "priority": 24
+  },
+  {
+    "code": "PDL",
+    "city": "Ponta Delgada",
+    "country": "PT",
+    "region": "europe",
+    "priority": 25
+  },
+  {
+    "code": "ORY",
+    "city": "Paris",
+    "country": "FR",
+    "region": "europe",
+    "priority": 26
+  },
+  {
+    "code": "NCE",
+    "city": "Nice",
+    "country": "FR",
+    "region": "europe",
+    "priority": 27
+  },
+  {
+    "code": "LYS",
+    "city": "Lyon",
+    "country": "FR",
+    "region": "europe",
+    "priority": 28
+  },
+  {
+    "code": "BRU",
+    "city": "Brussels",
+    "country": "BE",
+    "region": "europe",
+    "priority": 29
+  },
+  {
+    "code": "BER",
+    "city": "Berlin",
+    "country": "DE",
+    "region": "europe",
+    "priority": 30
+  },
+  {
+    "code": "MUC",
+    "city": "Munich",
+    "country": "DE",
+    "region": "europe",
+    "priority": 31
+  },
+  {
+    "code": "FRA",
+    "city": "Frankfurt am Main",
+    "country": "DE",
+    "region": "europe",
+    "priority": 32
+  },
+  {
+    "code": "DUS",
+    "city": "Dusseldorf",
+    "country": "DE",
+    "region": "europe",
+    "priority": 33
+  },
+  {
+    "code": "HAM",
+    "city": "Hamburg",
+    "country": "DE",
+    "region": "europe",
+    "priority": 34
+  },
+  {
+    "code": "ZRH",
+    "city": "Zurich",
+    "country": "CH",
+    "region": "europe",
+    "priority": 35
+  },
+  {
+    "code": "GVA",
+    "city": "Geneva",
+    "country": "CH",
+    "region": "europe",
+    "priority": 36
+  },
+  {
+    "code": "VIE",
+    "city": "Vienna",
+    "country": "AT",
+    "region": "europe",
+    "priority": 37
+  },
+  {
+    "code": "SZG",
+    "city": "Salzburg",
+    "country": "AT",
+    "region": "europe",
+    "priority": 38
+  },
+  {
+    "code": "BUD",
+    "city": "Budapest",
+    "country": "HU",
+    "region": "europe",
+    "priority": 39
+  },
+  {
+    "code": "PRG",
+    "city": "Prague",
+    "country": "CZ",
+    "region": "europe",
+    "priority": 40
+  },
+  {
+    "code": "WAW",
+    "city": "Warsaw",
+    "country": "PL",
+    "region": "europe",
+    "priority": 41
+  },
+  {
+    "code": "KRK",
+    "city": "Krakow",
+    "country": "PL",
+    "region": "europe",
+    "priority": 42
+  },
+  {
+    "code": "GDN",
+    "city": "Gdansk",
+    "country": "PL",
+    "region": "europe",
+    "priority": 43
+  },
+  {
+    "code": "CPH",
+    "city": "Copenhagen",
+    "country": "DK",
+    "region": "europe",
+    "priority": 44
+  },
+  {
+    "code": "ARN",
+    "city": "Stockholm",
+    "country": "SE",
+    "region": "europe",
+    "priority": 45
+  },
+  {
+    "code": "OSL",
+    "city": "Oslo",
+    "country": "NO",
+    "region": "europe",
+    "priority": 46
+  },
+  {
+    "code": "HEL",
+    "city": "Helsinki",
+    "country": "FI",
+    "region": "europe",
+    "priority": 47
+  },
+  {
+    "code": "RIX",
+    "city": "Riga",
+    "country": "LV",
+    "region": "europe",
+    "priority": 48
+  },
+  {
+    "code": "TLL",
+    "city": "Tallinn",
+    "country": "EE",
+    "region": "europe",
+    "priority": 49
+  },
+  {
+    "code": "VNO",
+    "city": "Vilnius",
+    "country": "LT",
+    "region": "europe",
+    "priority": 50
+  },
+  {
+    "code": "KEF",
+    "city": "Reykjavik",
+    "country": "IS",
+    "region": "europe",
+    "priority": 51
+  },
+  {
+    "code": "AGA",
+    "city": "Agadir",
+    "country": "MA",
+    "region": "africa",
+    "priority": 52
+  },
+  {
+    "code": "TNG",
+    "city": "Tangier",
+    "country": "MA",
+    "region": "africa",
+    "priority": 53
+  },
+  {
+    "code": "CMN",
+    "city": "Casablanca",
+    "country": "MA",
+    "region": "africa",
+    "priority": 54
+  },
+  {
+    "code": "TUN",
+    "city": "Tunis",
+    "country": "TN",
+    "region": "africa",
+    "priority": 55
+  },
+  {
+    "code": "IST",
+    "city": "Istanbul",
+    "country": "TR",
+    "region": "europe",
+    "priority": 56
+  },
+  {
+    "code": "SAW",
+    "city": "Istanbul",
+    "country": "TR",
+    "region": "europe",
+    "priority": 57
+  },
+  {
+    "code": "AYT",
+    "city": "Antalya",
+    "country": "TR",
+    "region": "europe",
+    "priority": 58
+  },
+  {
+    "code": "DLM",
+    "city": "Dalaman",
+    "country": "TR",
+    "region": "europe",
+    "priority": 59
+  },
+  {
+    "code": "BJV",
+    "city": "Bodrum",
+    "country": "TR",
+    "region": "europe",
+    "priority": 60
+  },
+  {
+    "code": "ADB",
+    "city": "Izmir",
+    "country": "TR",
+    "region": "europe",
+    "priority": 61
+  },
+  {
+    "code": "HER",
+    "city": "Heraklion",
+    "country": "GR",
+    "region": "europe",
+    "priority": 62
+  },
+  {
+    "code": "RHO",
+    "city": "Rhodes",
+    "country": "GR",
+    "region": "europe",
+    "priority": 63
+  },
+  {
+    "code": "CHQ",
+    "city": "Chania",
+    "country": "GR",
+    "region": "europe",
+    "priority": 64
+  },
+  {
+    "code": "ZTH",
+    "city": "Zakynthos",
+    "country": "GR",
+    "region": "europe",
+    "priority": 65
+  },
+  {
+    "code": "CFU",
+    "city": "Corfu",
+    "country": "GR",
+    "region": "europe",
+    "priority": 66
+  },
+  {
+    "code": "JTR",
+    "city": "Santorini",
+    "country": "GR",
+    "region": "europe",
+    "priority": 67
+  },
+  {
+    "code": "ATH",
+    "city": "Athens",
+    "country": "GR",
+    "region": "europe",
+    "priority": 68
+  },
+  {
+    "code": "SKG",
+    "city": "Thessaloniki",
+    "country": "GR",
+    "region": "europe",
+    "priority": 69
+  },
+  {
+    "code": "MLA",
+    "city": "Malta",
+    "country": "MT",
+    "region": "europe",
+    "priority": 70
+  },
+  {
+    "code": "CTA",
+    "city": "Catania",
+    "country": "IT",
+    "region": "europe",
+    "priority": 71
+  },
+  {
+    "code": "PMO",
+    "city": "Palermo",
+    "country": "IT",
+    "region": "europe",
+    "priority": 72
+  },
+  {
+    "code": "NAP",
+    "city": "Naples",
+    "country": "IT",
+    "region": "europe",
+    "priority": 73
+  },
+  {
+    "code": "BGY",
+    "city": "Bergamo",
+    "country": "IT",
+    "region": "europe",
+    "priority": 74
+  },
+  {
+    "code": "VCE",
+    "city": "Venice",
+    "country": "IT",
+    "region": "europe",
+    "priority": 75
+  },
+  {
+    "code": "BLQ",
+    "city": "Bologna",
+    "country": "IT",
+    "region": "europe",
+    "priority": 76
+  },
+  {
+    "code": "PSA",
+    "city": "Pisa",
+    "country": "IT",
+    "region": "europe",
+    "priority": 77
+  },
+  {
+    "code": "GOA",
+    "city": "Genoa",
+    "country": "IT",
+    "region": "europe",
+    "priority": 78
+  },
+  {
+    "code": "VLC",
+    "city": "Valencia",
+    "country": "ES",
+    "region": "europe",
+    "priority": 79
+  },
+  {
+    "code": "SVQ",
+    "city": "Seville",
+    "country": "ES",
+    "region": "europe",
+    "priority": 80
+  },
+  {
+    "code": "BIO",
+    "city": "Bilbao",
+    "country": "ES",
+    "region": "europe",
+    "priority": 81
+  },
+  {
+    "code": "SDR",
+    "city": "Santander",
+    "country": "ES",
+    "region": "europe",
+    "priority": 82
+  },
+  {
+    "code": "OVD",
+    "city": "Asturias",
+    "country": "ES",
+    "region": "europe",
+    "priority": 83
+  },
+  {
+    "code": "SCQ",
+    "city": "Santiago de Compostela",
+    "country": "ES",
+    "region": "europe",
+    "priority": 84
+  },
+  {
+    "code": "EAS",
+    "city": "San Sebastian",
+    "country": "ES",
+    "region": "europe",
+    "priority": 85
+  },
+  {
+    "code": "ZAZ",
+    "city": "Zaragoza",
+    "country": "ES",
+    "region": "europe",
+    "priority": 86
+  },
+  {
+    "code": "REU",
+    "city": "Reus",
+    "country": "ES",
+    "region": "europe",
+    "priority": 87
+  },
+  {
+    "code": "DXB",
+    "city": "Dubai",
+    "country": "AE",
+    "region": "middle_east",
+    "priority": 88
+  },
+  {
+    "code": "AUH",
+    "city": "Abu Dhabi",
+    "country": "AE",
+    "region": "middle_east",
+    "priority": 89
+  },
+  {
+    "code": "DOH",
+    "city": "Doha",
+    "country": "QA",
+    "region": "middle_east",
+    "priority": 90
+  },
+  {
+    "code": "AMM",
+    "city": "Amman",
+    "country": "JO",
+    "region": "middle_east",
+    "priority": 91
+  },
+  {
+    "code": "TLV",
+    "city": "Tel Aviv",
+    "country": "IL",
+    "region": "middle_east",
+    "priority": 92
+  },
+  {
+    "code": "JFK",
+    "city": "New York",
+    "country": "US",
+    "region": "north_america",
+    "priority": 93
+  },
+  {
+    "code": "EWR",
+    "city": "Newark",
+    "country": "US",
+    "region": "north_america",
+    "priority": 94
+  },
+  {
+    "code": "BOS",
+    "city": "Boston",
+    "country": "US",
+    "region": "north_america",
+    "priority": 95
+  },
+  {
+    "code": "BWI",
+    "city": "Baltimore",
+    "country": "US",
+    "region": "north_america",
+    "priority": 96
+  },
+  {
+    "code": "IAD",
+    "city": "Washington",
+    "country": "US",
+    "region": "north_america",
+    "priority": 97
+  },
+  {
+    "code": "ORD",
+    "city": "Chicago",
+    "country": "US",
+    "region": "north_america",
+    "priority": 98
+  },
+  {
+    "code": "LAX",
+    "city": "Los Angeles",
+    "country": "US",
+    "region": "north_america",
+    "priority": 99
+  },
+  {
+    "code": "SFO",
+    "city": "San Francisco",
+    "country": "US",
+    "region": "north_america",
+    "priority": 100
+  },
+  {
+    "code": "YYZ",
+    "city": "Toronto",
+    "country": "CA",
+    "region": "north_america",
+    "priority": 101
+  },
+  {
+    "code": "YUL",
+    "city": "Montreal",
+    "country": "CA",
+    "region": "north_america",
+    "priority": 102
+  },
+  {
+    "code": "YVR",
+    "city": "Vancouver",
+    "country": "CA",
+    "region": "north_america",
+    "priority": 103
+  },
+  {
+    "code": "MCO",
+    "city": "Orlando",
+    "country": "US",
+    "region": "north_america",
+    "priority": 104
+  },
+  {
+    "code": "MIA",
+    "city": "Miami",
+    "country": "US",
+    "region": "north_america",
+    "priority": 105
+  },
+  {
+    "code": "FLL",
+    "city": "Fort Lauderdale",
+    "country": "US",
+    "region": "north_america",
+    "priority": 106
+  },
+  {
+    "code": "LAS",
+    "city": "Las Vegas",
+    "country": "US",
+    "region": "north_america",
+    "priority": 107
+  },
+  {
+    "code": "ATL",
+    "city": "Atlanta",
+    "country": "US",
+    "region": "north_america",
+    "priority": 108
+  },
+  {
+    "code": "DFW",
+    "city": "Dallas",
+    "country": "US",
+    "region": "north_america",
+    "priority": 109
+  },
+  {
+    "code": "SEA",
+    "city": "Seattle",
+    "country": "US",
+    "region": "north_america",
+    "priority": 110
+  },
+  {
+    "code": "PHL",
+    "city": "Philadelphia",
+    "country": "US",
+    "region": "north_america",
+    "priority": 111
+  },
+  {
+    "code": "CUN",
+    "city": "Cancun",
+    "country": "MX",
+    "region": "north_america",
+    "priority": 112
+  },
+  {
+    "code": "PUJ",
+    "city": "Punta Cana",
+    "country": "DO",
+    "region": "caribbean",
+    "priority": 113
+  },
+  {
+    "code": "BGI",
+    "city": "Bridgetown",
+    "country": "BB",
+    "region": "caribbean",
+    "priority": 114
+  },
+  {
+    "code": "ANU",
+    "city": "Antigua",
+    "country": "AG",
+    "region": "caribbean",
+    "priority": 115
+  },
+  {
+    "code": "MBJ",
+    "city": "Montego Bay",
+    "country": "JM",
+    "region": "caribbean",
+    "priority": 116
+  },
+  {
+    "code": "SXM",
+    "city": "Saint Martin",
+    "country": "SX",
+    "region": "caribbean",
+    "priority": 117
+  },
+  {
+    "code": "SSH",
+    "city": "Sharm el-Sheikh",
+    "country": "EG",
+    "region": "africa",
+    "priority": 118
+  },
+  {
+    "code": "HRG",
+    "city": "Hurghada",
+    "country": "EG",
+    "region": "africa",
+    "priority": 119
+  },
+  {
+    "code": "MIR",
+    "city": "Monastir",
+    "country": "TN",
+    "region": "africa",
+    "priority": 120
+  },
+  {
+    "code": "BKK",
+    "city": "Bangkok",
+    "country": "TH",
+    "region": "asia_pacific",
+    "priority": 121
+  },
+  {
+    "code": "SIN",
+    "city": "Singapore",
+    "country": "SG",
+    "region": "asia_pacific",
+    "priority": 122
+  },
+  {
+    "code": "HKG",
+    "city": "Hong Kong",
+    "country": "HK",
+    "region": "asia_pacific",
+    "priority": 123
+  },
+  {
+    "code": "NRT",
+    "city": "Tokyo",
+    "country": "JP",
+    "region": "asia_pacific",
+    "priority": 124
+  },
+  {
+    "code": "HND",
+    "city": "Tokyo",
+    "country": "JP",
+    "region": "asia_pacific",
+    "priority": 125
+  },
+  {
+    "code": "ICN",
+    "city": "Seoul",
+    "country": "KR",
+    "region": "asia_pacific",
+    "priority": 126
+  },
+  {
+    "code": "DEL",
+    "city": "New Delhi",
+    "country": "IN",
+    "region": "asia_pacific",
+    "priority": 127
+  },
+  {
+    "code": "BOM",
+    "city": "Mumbai",
+    "country": "IN",
+    "region": "asia_pacific",
+    "priority": 128
+  },
+  {
+    "code": "SYD",
+    "city": "Sydney",
+    "country": "AU",
+    "region": "asia_pacific",
+    "priority": 129
+  },
+  {
+    "code": "GRU",
+    "city": "Sao Paulo",
+    "country": "BR",
+    "region": "latin_america",
+    "priority": 118
+  },
+  {
+    "code": "GIG",
+    "city": "Rio de Janeiro",
+    "country": "BR",
+    "region": "latin_america",
+    "priority": 119
+  },
+  {
+    "code": "EZE",
+    "city": "Buenos Aires",
+    "country": "AR",
+    "region": "latin_america",
+    "priority": 120
+  },
+  {
+    "code": "SCL",
+    "city": "Santiago",
+    "country": "CL",
+    "region": "latin_america",
+    "priority": 121
+  },
+  {
+    "code": "BOG",
+    "city": "Bogota",
+    "country": "CO",
+    "region": "latin_america",
+    "priority": 122
+  },
+  {
+    "code": "LIM",
+    "city": "Lima",
+    "country": "PE",
+    "region": "latin_america",
+    "priority": 123
+  },
+  {
+    "code": "DBV",
+    "city": "Dubrovnik",
+    "country": "HR",
+    "region": "europe",
+    "priority": 35
+  },
+  {
+    "code": "SPU",
+    "city": "Split",
+    "country": "HR",
+    "region": "europe",
+    "priority": 36
+  },
+  {
+    "code": "ZAD",
+    "city": "Zadar",
+    "country": "HR",
+    "region": "europe",
+    "priority": 37
+  },
+  {
+    "code": "PUY",
+    "city": "Pula",
+    "country": "HR",
+    "region": "europe",
+    "priority": 38
+  }
+]

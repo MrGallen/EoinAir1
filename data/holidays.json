@@ -1,0 +1,388 @@
+{
+  "2026/2027": [
+    {
+      "id": "2026-halloween",
+      "name": "Halloween mid-term",
+      "start": "2026-10-24",
+      "end": "2026-11-01",
+      "reopen": "2026-11-02",
+      "default_outbound_days": [
+        "Mon",
+        "Tue",
+        "Wed",
+        "Thu",
+        "Fri",
+        "Sat",
+        "Sun"
+      ],
+      "default_return_days": [
+        "Thu",
+        "Fri",
+        "Sat",
+        "Sun"
+      ],
+      "min_days": 3,
+      "max_days": 7,
+      "note": "Schools close Monday 26 October to Friday 30 October 2026 inclusive."
+    },
+    {
+      "id": "2026-christmas",
+      "name": "Christmas holidays",
+      "start": "2026-12-22",
+      "end": "2027-01-05",
+      "reopen": "2027-01-06",
+      "default_outbound_days": [
+        "Tue",
+        "Wed",
+        "Thu",
+        "Fri",
+        "Sat",
+        "Sun"
+      ],
+      "default_return_days": [
+        "Tue",
+        "Wed",
+        "Thu",
+        "Fri",
+        "Sat",
+        "Sun"
+      ],
+      "min_days": 5,
+      "max_days": 14,
+      "note": "Christmas holidays run Tuesday 22 December 2026 to Tuesday 5 January 2027; schools reopen Wednesday 6 January 2027."
+    },
+    {
+      "id": "2027-st-brigids",
+      "name": "St Brigid's weekend",
+      "start": "2027-01-30",
+      "end": "2027-02-01",
+      "reopen": "2027-02-02",
+      "default_outbound_days": [
+        "Fri",
+        "Sat",
+        "Sun"
+      ],
+      "default_return_days": [
+        "Mon",
+        "Tue"
+      ],
+      "min_days": 2,
+      "max_days": 4,
+      "note": "St Brigid's public holiday is Monday 1 February 2027."
+    },
+    {
+      "id": "2027-february-midterm",
+      "name": "February mid-term",
+      "start": "2027-02-13",
+      "end": "2027-02-21",
+      "reopen": "2027-02-22",
+      "default_outbound_days": [
+        "Thu",
+        "Fri",
+        "Sat",
+        "Sun"
+      ],
+      "default_return_days": [
+        "Thu",
+        "Fri",
+        "Sat",
+        "Sun"
+      ],
+      "min_days": 3,
+      "max_days": 7,
+      "note": "Post-primary mid-term is Monday 15 February to Friday 19 February 2027."
+    },
+    {
+      "id": "2027-st-patricks",
+      "name": "St Patrick's weekend",
+      "start": "2027-03-15",
+      "end": "2027-03-17",
+      "reopen": "2027-03-18",
+      "default_outbound_days": [
+        "Fri",
+        "Sat",
+        "Sun"
+      ],
+      "default_return_days": [
+        "Tue",
+        "Wed"
+      ],
+      "min_days": 2,
+      "max_days": 5,
+      "note": "St Patrick's Day is Wednesday 17 March 2027."
+    },
+    {
+      "id": "2027-easter",
+      "name": "Easter holidays",
+      "start": "2027-03-20",
+      "end": "2027-04-04",
+      "reopen": "2027-04-05",
+      "default_outbound_days": [
+        "Fri",
+        "Sat",
+        "Sun"
+      ],
+      "default_return_days": [
+        "Fri",
+        "Sat",
+        "Sun"
+      ],
+      "min_days": 5,
+      "max_days": 14,
+      "note": "Final school day is Friday 19 March 2027; schools reopen Monday 5 April 2027."
+    },
+    {
+      "id": "2027-may-bank-holiday",
+      "name": "May bank holiday",
+      "start": "2027-04-24",
+      "end": "2027-05-09",
+      "reopen": "2027-05-05",
+      "default_outbound_days": [
+        "Fri",
+        "Sat",
+        "Sun"
+      ],
+      "default_return_days": [
+        "Mon",
+        "Tue",
+        "Wed"
+      ],
+      "min_days": 3,
+      "max_days": 7,
+      "note": "May bank holiday is Monday 3 May 2027; many schools also close Tuesday 4 May."
+    },
+    {
+      "id": "2027-summer",
+      "name": "June/July/August summer",
+      "start": "2027-05-29",
+      "end": "2027-09-05",
+      "reopen": "2027-09-01",
+      "default_outbound_days": [
+        "Fri",
+        "Sat",
+        "Sun"
+      ],
+      "default_return_days": [
+        "Fri",
+        "Sat",
+        "Sun"
+      ],
+      "min_days": 7,
+      "max_days": 21,
+      "note": "Summer start and end vary by school; this is a flexible search window."
+    },
+    {
+      "id": "2026-november-break",
+      "name": "November Monday break",
+      "start": "2026-11-28",
+      "end": "2026-11-30",
+      "reopen": "2026-12-01",
+      "default_outbound_days": [
+        "Fri",
+        "Sat",
+        "Sun"
+      ],
+      "default_return_days": [
+        "Mon",
+        "Tue"
+      ],
+      "min_days": 2,
+      "max_days": 4,
+      "note": "Convenience weekend around the last Monday in November."
+    }
+  ],
+  "2027/2028": [
+    {
+      "id": "2027-halloween",
+      "name": "Halloween mid-term",
+      "start": "2027-10-23",
+      "end": "2027-10-31",
+      "reopen": "2027-11-01",
+      "default_outbound_days": [
+        "Mon",
+        "Tue",
+        "Wed",
+        "Thu",
+        "Fri",
+        "Sat",
+        "Sun"
+      ],
+      "default_return_days": [
+        "Thu",
+        "Fri",
+        "Sat",
+        "Sun"
+      ],
+      "min_days": 3,
+      "max_days": 7,
+      "note": "Schools close Monday 25 October to Friday 29 October 2027 inclusive."
+    },
+    {
+      "id": "2027-christmas",
+      "name": "Christmas holidays",
+      "start": "2027-12-22",
+      "end": "2028-01-05",
+      "reopen": "2028-01-06",
+      "default_outbound_days": [
+        "Tue",
+        "Wed",
+        "Thu",
+        "Fri",
+        "Sat",
+        "Sun"
+      ],
+      "default_return_days": [
+        "Tue",
+        "Wed",
+        "Thu",
+        "Fri",
+        "Sat",
+        "Sun"
+      ],
+      "min_days": 5,
+      "max_days": 14,
+      "note": "Christmas holidays run Wednesday 22 December 2027 to Wednesday 5 January 2028; schools reopen Thursday 6 January 2028."
+    },
+    {
+      "id": "2028-st-brigids",
+      "name": "St Brigid's weekend",
+      "start": "2028-02-05",
+      "end": "2028-02-07",
+      "reopen": "2028-02-08",
+      "default_outbound_days": [
+        "Fri",
+        "Sat",
+        "Sun"
+      ],
+      "default_return_days": [
+        "Mon",
+        "Tue"
+      ],
+      "min_days": 2,
+      "max_days": 4,
+      "note": "St Brigid's public holiday is Monday 7 February 2028."
+    },
+    {
+      "id": "2028-february-midterm",
+      "name": "February mid-term",
+      "start": "2028-02-19",
+      "end": "2028-02-27",
+      "reopen": "2028-02-28",
+      "default_outbound_days": [
+        "Thu",
+        "Fri",
+        "Sat",
+        "Sun"
+      ],
+      "default_return_days": [
+        "Thu",
+        "Fri",
+        "Sat",
+        "Sun"
+      ],
+      "min_days": 3,
+      "max_days": 7,
+      "note": "Post-primary mid-term is Monday 21 February to Friday 25 February 2028."
+    },
+    {
+      "id": "2028-st-patricks",
+      "name": "St Patrick's weekend",
+      "start": "2028-03-11",
+      "end": "2028-03-26",
+      "reopen": "2028-03-21",
+      "default_outbound_days": [
+        "Thu",
+        "Fri",
+        "Sat",
+        "Sun"
+      ],
+      "default_return_days": [
+        "Sun",
+        "Mon",
+        "Tue"
+      ],
+      "min_days": 2,
+      "max_days": 5,
+      "note": "St Patrick's Day is Friday 17 March 2028."
+    },
+    {
+      "id": "2028-easter",
+      "name": "Easter holidays",
+      "start": "2028-04-08",
+      "end": "2028-04-23",
+      "reopen": "2028-04-24",
+      "default_outbound_days": [
+        "Fri",
+        "Sat",
+        "Sun"
+      ],
+      "default_return_days": [
+        "Fri",
+        "Sat",
+        "Sun"
+      ],
+      "min_days": 5,
+      "max_days": 14,
+      "note": "Final school day is Friday 7 April 2028; schools reopen Monday 24 April 2028."
+    },
+    {
+      "id": "2028-may-bank-holiday",
+      "name": "May bank holiday",
+      "start": "2028-04-22",
+      "end": "2028-05-07",
+      "reopen": "2028-05-03",
+      "default_outbound_days": [
+        "Fri",
+        "Sat",
+        "Sun"
+      ],
+      "default_return_days": [
+        "Mon",
+        "Tue",
+        "Wed"
+      ],
+      "min_days": 3,
+      "max_days": 7,
+      "note": "May bank holiday is Monday 1 May 2028; many schools also close Tuesday 2 May."
+    },
+    {
+      "id": "2028-summer",
+      "name": "June/July/August summer",
+      "start": "2028-05-27",
+      "end": "2028-09-03",
+      "reopen": "2028-09-01",
+      "default_outbound_days": [
+        "Fri",
+        "Sat",
+        "Sun"
+      ],
+      "default_return_days": [
+        "Fri",
+        "Sat",
+        "Sun"
+      ],
+      "min_days": 7,
+      "max_days": 21,
+      "note": "Summer start and end vary by school; this is a flexible search window."
+    },
+    {
+      "id": "2027-november-break",
+      "name": "November Monday break",
+      "start": "2027-11-27",
+      "end": "2027-11-29",
+      "reopen": "2027-11-30",
+      "default_outbound_days": [
+        "Fri",
+        "Sat",
+        "Sun"
+      ],
+      "default_return_days": [
+        "Mon",
+        "Tue"
+      ],
+      "min_days": 2,
+      "max_days": 4,
+      "note": "Convenience weekend around the last Monday in November."
+    }
+  ]
+}
